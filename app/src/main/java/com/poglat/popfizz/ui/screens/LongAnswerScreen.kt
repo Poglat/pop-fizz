@@ -13,7 +13,7 @@ fun LongAnswerScreen(
     viewModel: LongAnswerViewModel = viewModel()
 ) {
     Column(modifier = modifier) {
-        Counter(0, viewModel.totalFlags)
+        Counter(viewModel.correctCount, viewModel.totalFlags)
         for (state in viewModel.flagStates) {
             FlagText(state, false)
         }
