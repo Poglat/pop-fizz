@@ -27,4 +27,5 @@ class LongAnswerViewModel: ViewModel() {
             )
         )
     )
+    val totalFlags = flagStates.size
 }
