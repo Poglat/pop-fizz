@@ -1,11 +1,13 @@
 package com.poglat.popfizz.ui.screens
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.ui.components.Counter
 import com.poglat.popfizz.ui.components.FlagText
+import com.poglat.popfizz.ui.components.GameTimer
 
 @Composable
 fun LongAnswerScreen(
@@ -13,7 +15,10 @@ fun LongAnswerScreen(
     viewModel: LongAnswerViewModel = viewModel()
 ) {
     Column(modifier = modifier) {
-        Counter(viewModel.correctCount, viewModel.totalFlags)
+        Row(){
+            Counter(viewModel.correctCount, viewModel.totalFlags)
+            GameTimer(viewModel.timeState)
+        }
         for (state in viewModel.flagStates) {
             FlagText(state, false)
         }

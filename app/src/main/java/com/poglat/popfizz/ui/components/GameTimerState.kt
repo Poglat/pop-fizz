@@ -1,0 +1,30 @@
+package com.poglat.popfizz.ui.components
+
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.setValue
+import java.util.TimerTask
+import kotlin.concurrent.timer
+
+
+class GameTimerState(val targetTime: Int) {
+    var runningTime by mutableIntStateOf(0)
+
+    val ticker = run {
+        val action: TimerTask.() -> Unit =
+            if (targetTime >= 0) {
+                {
+                    if (++runningTime == targetTime) stop()
+                }
+            }
+            else {
+                { runningTime++ }
+            }
+
+        timer(initialDelay = 1000, period = 1000, action = action)
+    }
+
+    fun stop() {
+        ticker.cancel()
+    }
+}
