@@ -12,6 +12,8 @@ fun LongAnswerScreen(
     viewModel: LongAnswerViewModel = viewModel()
 ) {
     Column(modifier = modifier) {
-        FlagText(viewModel.flagState, false)
+        for (state in viewModel.flagStates) {
+            FlagText(state, false)
+        }
     }
 }
