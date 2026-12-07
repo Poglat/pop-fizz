@@ -8,7 +8,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 @Composable
-fun FlagText(state: FlagTextState, timeUp: Boolean) {
+fun FlagText(
+    state: FlagTextState,
+    timeUp: Boolean
+) {
     var editable = false
     var displayText = state.formalName
     var backColor = Color.LightGray

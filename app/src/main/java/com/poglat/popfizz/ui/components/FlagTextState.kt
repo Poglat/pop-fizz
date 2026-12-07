@@ -4,7 +4,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 
-class FlagTextState(val countryId: String, val formalName: String, val validNames: List<String>) {
+class FlagTextState(
+    val countryId: String,
+    val formalName: String,
+    val validNames: List<String>
+) {
     var correct by mutableStateOf(false)
     var inputText by mutableStateOf("")
 
