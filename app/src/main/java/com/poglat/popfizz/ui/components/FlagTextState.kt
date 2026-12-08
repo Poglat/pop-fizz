@@ -3,6 +3,7 @@ package com.poglat.popfizz.ui.components
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.poglat.popfizz.utils.normalize
 
 class FlagTextState(
     val countryId: String,
@@ -14,9 +15,10 @@ class FlagTextState(
     var inputText by mutableStateOf("")
         private set
 
-    fun checkName(checkText: String) {
+    fun checkName(inText: String) {
+        val checkText = inText.normalize()
         for (name in validNames) {
-            if (name == checkText) { // TODO: Add Normalize Function
+            if (name == checkText) {
                 correct = true
                 return
             }
