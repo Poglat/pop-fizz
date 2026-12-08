@@ -10,7 +10,9 @@ class FlagTextState(
     val validNames: List<String>
 ) {
     var correct by mutableStateOf(false)
+        private set
     var inputText by mutableStateOf("")
+        private set
 
     fun checkName(checkText: String) {
         for (name in validNames) {

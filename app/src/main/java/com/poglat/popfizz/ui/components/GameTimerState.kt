@@ -7,12 +7,13 @@ import androidx.compose.runtime.setValue
 import java.util.TimerTask
 import kotlin.concurrent.timer
 
-
 class GameTimerState(val targetTime: Int) {
     var runningTime by mutableIntStateOf(0)
+        private set
     var timeUp by mutableStateOf(false)
+        private set
 
-    val ticker = run {
+    private val ticker = run {
         val action: TimerTask.() -> Unit =
             if (targetTime >= 0) {
                 {
