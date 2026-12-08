@@ -2,6 +2,7 @@ package com.poglat.popfizz.ui.components
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import java.util.TimerTask
 import kotlin.concurrent.timer
@@ -9,6 +10,7 @@ import kotlin.concurrent.timer
 
 class GameTimerState(val targetTime: Int) {
     var runningTime by mutableIntStateOf(0)
+    var timeUp by mutableStateOf(false)
 
     val ticker = run {
         val action: TimerTask.() -> Unit =
@@ -26,5 +28,6 @@ class GameTimerState(val targetTime: Int) {
 
     fun stop() {
         ticker.cancel()
+        timeUp = true
     }
 }

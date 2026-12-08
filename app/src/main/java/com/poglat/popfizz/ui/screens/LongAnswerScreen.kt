@@ -20,7 +20,7 @@ fun LongAnswerScreen(
             GameTimer(viewModel.timeState)
         }
         for (state in viewModel.flagStates) {
-            FlagText(state, false)
+            FlagText(state, viewModel.timeState.timeUp)
         }
     }
 }
