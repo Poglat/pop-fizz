@@ -19,6 +19,9 @@ import json
 import sys
 import urllib.request, urllib.parse
 
+DATAPATH = 'out/RawData.txt'
+JSONPATH = 'out/flag.json'
+
 # Maintain order within the query, names can vary
 class varIndex(enum.Enum):
   CODE = 0
@@ -81,11 +84,20 @@ def main():
 
   for entity in rawJSON['results']['bindings']:
     item = {}
-    for var in vars:
-      data = entity[var]['value']
+    for var in range(len(vars)):
+      data = entity[vars[var]]['value']
 
-      # Handle continent name to index conversion
-      if var == vars[varIndex.CONTINENT.value]:
+      if var == varIndex.CODE.value:
+        item['isoCode'] = data
+      
+      elif var == varIndex.NAME.value:
+        item['displayName'] = data
+        item['checkNames'] = [data.lower()]
+
+      elif var == varIndex.UN.value:
+        item['unMembership'] = int(data == 'true')
+
+      elif var == varIndex.CONTINENT.value:
         try:
           i = CONTINENTVALUE[data]
         
@@ -100,23 +112,19 @@ def main():
             print("Erroneous continent:", data)
             exit()
         
-        item[var] = i
+        item['continent'] = i
 
-      elif var == vars[varIndex.UN.value]:
-        item[var] = int(data == 'true')
-
-      elif var == vars[varIndex.FLAG.value]:
+      elif var == varIndex.FLAG.value:
         pass
-
-      else:
-        item[var] = data
     
     cleanedData.append(item)
 
   cleanedJSON = json.dumps(cleanedData, indent=2)
 
-  with open('out/flag.json', 'w') as f:
+  with open(JSONPATH, 'w') as f:
     f.write(cleanedJSON)
+  
+  print('JSON written to')
 
 
 def write_data_request():
@@ -133,13 +141,13 @@ def write_data_request():
   f = urllib.request.urlopen(req)
   dataString = (f.read().decode('UTF-8'))
 
-  with open('out/RawData.txt', 'w') as f:
+  with open(DATAPATH, 'w') as f:
     f.write(dataString)
 
 
 def read_data_request():
   try: 
-    with open('out/RawData.txt', 'r') as f:
+    with open(DATAPATH, 'r') as f:
       return f.read()
 
   except FileNotFoundError:
