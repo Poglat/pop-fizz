@@ -1,0 +1,55 @@
+SPDX-License-Identifier: CC0-1.0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+This file contains a few miscellaneous SPARQL queries that are relevant to the
+goal of collecting the maximum numbers of flags. These are believed to be 
+correct, but may be innaccurate now,or become innaccurate over time. 
+
+If you wish to use them make sure you have some edge cases or a target number in
+mind to verify the output is accurate 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+All UN Member States (no observers; Vatican, Palestine, e.t.c.)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SELECT DISTINCT ?state ?stateLabel 
+WHERE 
+{
+  # Qualification
+  ?state  p:P463  ?member .          
+  ?member ps:P463 wd:Q1065 . # United Nations
+  
+  ?state p:P31 ?instance .
+  ?instance ps:P31 wd:Q3624078 . # Sovereign State
+  
+  # Filters
+  MINUS { ?state p:P576 ?y . } # Dissolved, abolished or demolished
+  MINUS { ?member pq:P582 ?x . } # Membership that ended
+  
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+ORDER BY ?stateLabel
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+All Entities with an ISO 3166 Alpha-2 Code (must be filtered to be useful)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SELECT DISTINCT ?state ?codeVal
+WHERE 
+{
+  # Qualification
+  ?state p:P297 ?code .
+  ?code ps:P297 ?codeVal .
+  
+  ?state wdt:P163 ?flag.
+  
+  # Filters
+  FILTER( 
+    ?state != wd:Q756617 && # Kingdom of Denmark DK duplicate
+    ?state != wd:Q40362 &&  # SADR EH duplicate
+    ?state != wd:Q29999     # Kingdom of Netherlands NL duplicate
+  )
+  MINUS { ?code pq:P582 ?a } # Code no longer in use
+  #MINUS { ?state = Q756617 ?b }
+}
+ORDER BY ?codeVal
