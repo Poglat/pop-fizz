@@ -57,3 +57,5 @@ Unless otherwise stated:
 - All Pop Fizz source code is licensed under the [GPL-3.0 only](LICENSE).
 
 - All Pop Fizz visual assets, and documentation are licensed under [CC0-1.0](LICENSES/CC0-1.0.txt)
+
+To check the licensing of the different flags check [FlagAttribution.md](FlagAttributions.md)
