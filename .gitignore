@@ -1,14 +1,21 @@
+# File Types
+*.DS_Store
 *.iml
-.gradle
-/local.properties
-.idea
-app/build
-.kotlin
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
 *.jks
 *.keystore
+
+# File Patterns
+local.properties
+
+# Folder Patterns
+.cxx
+.externalNativeBuild
+.gradle
+.idea
+.kotlin
+
+# Specific Folders
+/app/build
+/build
+/captures
+/scripts/raw
