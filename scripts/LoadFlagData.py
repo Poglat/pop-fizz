@@ -148,7 +148,6 @@ def main():
     cleanedData.append(item)
   
   cleanedData = handle_duplicates(cleanedData)
-  cleanedJSON = json.dumps(cleanedData, indent=2)
 
   for n, item in enumerate(cleanedData):
     if n != 0 and n % 10 == 0:
@@ -156,7 +155,9 @@ def main():
     
     print('country', item['displayName'])
     get_flag_data(item['flag'],item['isoCode'], item['displayName'])
+    del(cleanedData[n]['flag'])
 
+  cleanedJSON = json.dumps(cleanedData, indent=2)
   with open(JSONPATH, 'w') as f:
     f.write(cleanedJSON)
   
