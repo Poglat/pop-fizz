@@ -14,6 +14,10 @@
 * planned to be improved in future                                             *
 *****************************************************************************'''
 
+################################################################################
+#          WARNING: MADE VERY POORLY!! URGENTLY NEED OF A REWRITE !!!          #
+################################################################################
+
 import enum
 import json
 import sys
@@ -60,7 +64,8 @@ WHERE {
   
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }
-ORDER BY ?isoCode'''
+ORDER BY ?isoCode
+'''
 
 CONTINENTVALUE = {
   'Africa': 0,
@@ -81,7 +86,7 @@ def main():
   vars = rawJSON['head']['vars']
 
   cleanedData = []
-
+  flag_files = []
   for entity in rawJSON['results']['bindings']:
     item = {}
     for var in range(len(vars)):
@@ -115,10 +120,13 @@ def main():
         item['continent'] = i
 
       elif var == varIndex.FLAG.value:
-        pass
+        data = data.split("Special:FilePath/")[1]
+        flag_files.append(data)
+        item['flag'] = data # removed in cleaning duplicates
     
     cleanedData.append(item)
-
+  
+  cleanedData = handle_duplicates(cleanedData)
   cleanedJSON = json.dumps(cleanedData, indent=2)
 
   with open(JSONPATH, 'w') as f:
@@ -154,6 +162,82 @@ def read_data_request():
     print('Data file not found, add load as an argument')
     print(f'example usage: python3 {sys.argv[0]} load')
     exit()
+
+
+def handle_duplicates(in_list):
+  print(in_list[0])
+  out_list = []
+
+  # filter by flag
+  print('looking for repeat flags...')
+  testing_dictionary = {}
+
+  for country in in_list:
+
+    if not country['flag'] in testing_dictionary:
+      testing_dictionary[country['flag']] = [country]
+    
+    else:
+      testing_dictionary[country['flag']].append(country)
+  
+  in_list = []
+
+  for objectSet in testing_dictionary.values():
+    if len(objectSet) == 1:
+      in_list.append(objectSet[0])
+
+    else:
+      in_list.append(open_select_dialogue(objectSet))
+  
+  # filter by country code
+  print('Looking for repeat ISO codes...')
+  testing_dictionary = {}
+
+  for country in in_list:
+
+    if not country['isoCode'] in testing_dictionary:
+      testing_dictionary[country['isoCode']] = [country]
+    
+    else:
+      testing_dictionary[country['isoCode']].append(country)
+  
+
+  for objectSet in testing_dictionary.values():
+    if len(objectSet) == 1:
+      out_list.append(objectSet[0])
+
+    else:
+      out_list.append(open_select_dialogue(objectSet))
+
+  return out_list
+
+
+def open_select_dialogue(target_set):
+  print('Duplicates have been found and listed here')
+  print('Enter the index of the one you\'d like to keep')
+
+  option_count = 0
+  for n, data in enumerate(target_set):
+    print(f'{n + 1}.')
+    for d in data:
+      if d == 'continent':
+        print(d, list(CONTINENTVALUE)[data[d]])
+      else:
+        print(d, data[d])
+      option_count += 1
+    
+    print()
+
+
+  index = -1
+  while True:
+    index = input('index? ').strip()
+    if index.isnumeric() and int(index) in range(option_count + 1):
+      break
+
+    print(n)
+
+  return target_set[int(index) - 1]
 
 if __name__ == '__main__':
   # Avoid querying every time while testing
