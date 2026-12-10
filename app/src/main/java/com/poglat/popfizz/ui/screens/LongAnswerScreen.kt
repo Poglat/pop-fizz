@@ -4,8 +4,8 @@ package com.poglat.popfizz.ui.screens
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -18,15 +18,16 @@ fun LongAnswerScreen(
     modifier: Modifier = Modifier,
     viewModel: LongAnswerViewModel = viewModel(factory = LongAnswerViewModel.Factory)
 ) {
-    Column(
-        modifier = modifier
-            .verticalScroll(rememberScrollState())) {
-        Row(){
+
+    Column (modifier = modifier){
+        Row {
             Counter(viewModel.correctCount, viewModel.totalFlags)
             GameTimer(viewModel.timeState)
         }
-        for (state in viewModel.flagStates) {
-            FlagText(state, viewModel.timeState.timeUp)
+        LazyColumn{
+            items(viewModel.flagStates) { flagState ->
+                FlagText(flagState, viewModel.timeState.timeUp)
+            }
         }
     }
 }

@@ -35,7 +35,7 @@ fun FlagText(
                 .data("file:///android_asset/flags/${state.countryId}.svg")
                 .build(),
             contentDescription = "flag with ISO 3166 Code ${state.countryId}",
-            contentScale = ContentScale.Crop,
+            contentScale = ContentScale.Fit,
         )
         OutlinedTextField(
             readOnly = !editable,
