@@ -5,7 +5,7 @@
     "checkNames": [
       "andorra"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -15,7 +15,7 @@
       "united arab emirates",
       "uae"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -24,7 +24,7 @@
     "checkNames": [
       "afghanistan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -33,7 +33,7 @@
     "checkNames": [
       "antigua and barbuda"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -42,7 +42,7 @@
     "checkNames": [
       "anguilla"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -51,7 +51,7 @@
     "checkNames": [
       "albania"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -60,7 +60,7 @@
     "checkNames": [
       "armenia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -69,7 +69,7 @@
     "checkNames": [
       "angola"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -78,7 +78,7 @@
     "checkNames": [
       "argentina"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -87,7 +87,7 @@
     "checkNames": [
       "american samoa"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -96,7 +96,7 @@
     "checkNames": [
       "austria"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -105,7 +105,7 @@
     "checkNames": [
       "australia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -114,7 +114,7 @@
     "checkNames": [
       "aruba"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -123,7 +123,7 @@
     "checkNames": [
       "azerbaijan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -133,7 +133,7 @@
       "bosnia and herzegovina",
       "bosnia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -142,7 +142,7 @@
     "checkNames": [
       "barbados"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -151,7 +151,7 @@
     "checkNames": [
       "bangladesh"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -160,7 +160,7 @@
     "checkNames": [
       "belgium"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -169,7 +169,7 @@
     "checkNames": [
       "burkina faso"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -178,7 +178,7 @@
     "checkNames": [
       "bulgaria"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -187,7 +187,7 @@
     "checkNames": [
       "bahrain"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -196,7 +196,7 @@
     "checkNames": [
       "burundi"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -205,7 +205,7 @@
     "checkNames": [
       "benin"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -214,7 +214,7 @@
     "checkNames": [
       "saint barth\u00e9lemy"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -223,7 +223,7 @@
     "checkNames": [
       "bermuda"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -232,7 +232,7 @@
     "checkNames": [
       "brunei"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -241,7 +241,7 @@
     "checkNames": [
       "bolivia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -250,7 +250,7 @@
     "checkNames": [
       "brazil"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -260,7 +260,7 @@
       "the bahamas",
       "bahamas"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -269,7 +269,7 @@
     "checkNames": [
       "bhutan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -278,7 +278,7 @@
     "checkNames": [
       "norway"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -287,7 +287,7 @@
     "checkNames": [
       "botswana"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -296,7 +296,7 @@
     "checkNames": [
       "belarus"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -305,7 +305,7 @@
     "checkNames": [
       "belize"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -314,7 +314,7 @@
     "checkNames": [
       "canada"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -325,7 +325,7 @@
       "dr congo",
       "congo kinshasa"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -335,7 +335,7 @@
       "central african republic",
       "car"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -346,7 +346,7 @@
       "congo republic",
       "congo brazzaville"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -355,7 +355,7 @@
     "checkNames": [
       "switzerland"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -363,9 +363,9 @@
     "displayName": "Ivory Coast",
     "checkNames": [
       "ivory coast",
-      "code divoire"
+      "cote divoire"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -374,7 +374,7 @@
     "checkNames": [
       "cook islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -383,7 +383,7 @@
     "checkNames": [
       "chile"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -392,7 +392,7 @@
     "checkNames": [
       "cameroon"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -402,7 +402,7 @@
       "people's republic of china",
       "china"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -411,7 +411,7 @@
     "checkNames": [
       "colombia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -420,7 +420,7 @@
     "checkNames": [
       "france"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -429,7 +429,7 @@
     "checkNames": [
       "costa rica"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -438,7 +438,7 @@
     "checkNames": [
       "cuba"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -448,7 +448,7 @@
       "cape verde",
       "cabo verde"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -458,7 +458,7 @@
       "cura\u00e7ao",
       "curacao"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -467,7 +467,7 @@
     "checkNames": [
       "christmas island"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 1
   },
   {
@@ -476,7 +476,7 @@
     "checkNames": [
       "cyprus"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -486,7 +486,7 @@
       "czech republic",
       "czechia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -495,7 +495,7 @@
     "checkNames": [
       "germany"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -504,7 +504,7 @@
     "checkNames": [
       "diego garcia"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 0
   },
   {
@@ -513,7 +513,7 @@
     "checkNames": [
       "djibouti"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -523,7 +523,7 @@
       "kingdom of denmark",
       "denmark"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -532,7 +532,7 @@
     "checkNames": [
       "dominica"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -541,7 +541,7 @@
     "checkNames": [
       "dominican republic"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -550,7 +550,7 @@
     "checkNames": [
       "algeria"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -559,7 +559,7 @@
     "checkNames": [
       "ecuador"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -568,7 +568,7 @@
     "checkNames": [
       "estonia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -577,7 +577,7 @@
     "checkNames": [
       "egypt"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -586,7 +586,7 @@
     "checkNames": [
       "eritrea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -595,7 +595,7 @@
     "checkNames": [
       "spain"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -604,7 +604,7 @@
     "checkNames": [
       "ethiopia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -613,7 +613,7 @@
     "checkNames": [
       "finland"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -622,7 +622,7 @@
     "checkNames": [
       "fiji"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -631,7 +631,7 @@
     "checkNames": [
       "falkland islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 5
   },
   {
@@ -641,7 +641,7 @@
       "federated states of micronesia",
       "micronesia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -650,7 +650,7 @@
     "checkNames": [
       "faroe islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -659,7 +659,7 @@
     "checkNames": [
       "gabon"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -669,7 +669,7 @@
       "united kingdom",
       "uk"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -678,7 +678,7 @@
     "checkNames": [
       "grenada"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -687,7 +687,7 @@
     "checkNames": [
       "georgia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -696,7 +696,7 @@
     "checkNames": [
       "guernsey"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -705,7 +705,7 @@
     "checkNames": [
       "ghana"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -714,7 +714,7 @@
     "checkNames": [
       "gibraltar"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -723,7 +723,7 @@
     "checkNames": [
       "greenland"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -733,7 +733,7 @@
       "the gambia",
       "gambia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -742,7 +742,7 @@
     "checkNames": [
       "guinea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -751,7 +751,7 @@
     "checkNames": [
       "guadeloupe"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -760,7 +760,7 @@
     "checkNames": [
       "equatorial guinea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -769,7 +769,7 @@
     "checkNames": [
       "greece"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -780,7 +780,7 @@
       "south georgia",
       "sgssi"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 5
   },
   {
@@ -789,7 +789,7 @@
     "checkNames": [
       "guatemala"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -798,7 +798,7 @@
     "checkNames": [
       "guam"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -807,7 +807,7 @@
     "checkNames": [
       "guinea bissau"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -816,7 +816,7 @@
     "checkNames": [
       "guyana"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -825,7 +825,7 @@
     "checkNames": [
       "hong kong"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 1
   },
   {
@@ -834,7 +834,7 @@
     "checkNames": [
       "honduras"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -843,7 +843,7 @@
     "checkNames": [
       "croatia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -852,7 +852,7 @@
     "checkNames": [
       "haiti"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -861,7 +861,7 @@
     "checkNames": [
       "hungary"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -870,7 +870,7 @@
     "checkNames": [
       "indonesia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -879,7 +879,7 @@
     "checkNames": [
       "ireland"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -888,7 +888,7 @@
     "checkNames": [
       "israel"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -897,7 +897,7 @@
     "checkNames": [
       "isle of man"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -906,7 +906,7 @@
     "checkNames": [
       "india"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -916,7 +916,7 @@
       "british indian ocean territory",
       "biot"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 0
   },
   {
@@ -925,7 +925,7 @@
     "checkNames": [
       "iraq"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -934,7 +934,7 @@
     "checkNames": [
       "iran"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -943,7 +943,7 @@
     "checkNames": [
       "iceland"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -952,7 +952,7 @@
     "checkNames": [
       "italy"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -961,7 +961,7 @@
     "checkNames": [
       "jersey"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -970,7 +970,7 @@
     "checkNames": [
       "jamaica"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -979,7 +979,7 @@
     "checkNames": [
       "jordan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -988,7 +988,7 @@
     "checkNames": [
       "japan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -997,7 +997,7 @@
     "checkNames": [
       "kenya"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1006,7 +1006,7 @@
     "checkNames": [
       "kyrgyzstan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1015,7 +1015,7 @@
     "checkNames": [
       "cambodia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1024,7 +1024,7 @@
     "checkNames": [
       "kiribati"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1033,7 +1033,7 @@
     "checkNames": [
       "comoros"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1043,7 +1043,7 @@
       "saint kitts and nevis",
       "st kitts and nevis"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1052,7 +1052,7 @@
     "checkNames": [
       "north korea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1061,7 +1061,7 @@
     "checkNames": [
       "south korea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1070,7 +1070,7 @@
     "checkNames": [
       "kuwait"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1079,7 +1079,7 @@
     "checkNames": [
       "cayman islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1088,7 +1088,7 @@
     "checkNames": [
       "kazakhstan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1097,7 +1097,7 @@
     "checkNames": [
       "laos"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1106,7 +1106,7 @@
     "checkNames": [
       "lebanon"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1116,7 +1116,7 @@
       "saint lucia",
       "st lucia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1125,7 +1125,7 @@
     "checkNames": [
       "liechtenstein"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1134,7 +1134,7 @@
     "checkNames": [
       "sri lanka"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1143,7 +1143,7 @@
     "checkNames": [
       "liberia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1152,7 +1152,7 @@
     "checkNames": [
       "lesotho"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1161,7 +1161,7 @@
     "checkNames": [
       "lithuania"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1170,7 +1170,7 @@
     "checkNames": [
       "luxembourg"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1179,7 +1179,7 @@
     "checkNames": [
       "latvia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1188,7 +1188,7 @@
     "checkNames": [
       "libya"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1197,7 +1197,7 @@
     "checkNames": [
       "morocco"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1206,7 +1206,7 @@
     "checkNames": [
       "monaco"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1215,7 +1215,7 @@
     "checkNames": [
       "moldova"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1224,7 +1224,7 @@
     "checkNames": [
       "montenegro"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1233,7 +1233,7 @@
     "checkNames": [
       "madagascar"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1242,7 +1242,7 @@
     "checkNames": [
       "marshall islands"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1252,7 +1252,7 @@
       "north macedonia",
       "macedonia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1261,7 +1261,7 @@
     "checkNames": [
       "mali"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1270,7 +1270,7 @@
     "checkNames": [
       "myanmar"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1279,7 +1279,7 @@
     "checkNames": [
       "mongolia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1289,7 +1289,7 @@
       "macau",
       "macao"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 1
   },
   {
@@ -1298,7 +1298,7 @@
     "checkNames": [
       "northern mariana islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1307,7 +1307,7 @@
     "checkNames": [
       "martinique"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1316,7 +1316,7 @@
     "checkNames": [
       "mauritania"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1325,7 +1325,7 @@
     "checkNames": [
       "montserrat"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1334,7 +1334,7 @@
     "checkNames": [
       "malta"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1343,7 +1343,7 @@
     "checkNames": [
       "mauritius"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1352,7 +1352,7 @@
     "checkNames": [
       "maldives"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1361,7 +1361,7 @@
     "checkNames": [
       "malawi"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1370,7 +1370,7 @@
     "checkNames": [
       "mexico"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1379,7 +1379,7 @@
     "checkNames": [
       "malaysia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1388,7 +1388,7 @@
     "checkNames": [
       "mozambique"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1397,7 +1397,7 @@
     "checkNames": [
       "namibia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1408,7 +1408,7 @@
       "kanak",
       "flnks"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1417,7 +1417,7 @@
     "checkNames": [
       "niger"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1426,7 +1426,7 @@
     "checkNames": [
       "norfolk island"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1435,7 +1435,7 @@
     "checkNames": [
       "nigeria"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1444,7 +1444,7 @@
     "checkNames": [
       "nicaragua"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1454,7 +1454,7 @@
       "kingdom of the netherlands",
       "netherlands"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1463,7 +1463,7 @@
     "checkNames": [
       "nepal"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1472,7 +1472,7 @@
     "checkNames": [
       "nauru"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1481,7 +1481,7 @@
     "checkNames": [
       "niue"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1490,7 +1490,7 @@
     "checkNames": [
       "new zealand"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1499,7 +1499,7 @@
     "checkNames": [
       "oman"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1508,7 +1508,7 @@
     "checkNames": [
       "panama"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1517,7 +1517,7 @@
     "checkNames": [
       "peru"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -1526,7 +1526,7 @@
     "checkNames": [
       "french polynesia"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1535,7 +1535,7 @@
     "checkNames": [
       "papua new guinea"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1544,7 +1544,7 @@
     "checkNames": [
       "philippines"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1553,7 +1553,7 @@
     "checkNames": [
       "pakistan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1562,7 +1562,7 @@
     "checkNames": [
       "poland"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1571,8 +1571,8 @@
     "checkNames": [
       "saint pierre and miquelon",
       "st pierre and miquelon"
-    ],
-    "unMembership": 0,
+        ],
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1581,7 +1581,7 @@
     "checkNames": [
       "pitcairn islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1590,7 +1590,7 @@
     "checkNames": [
       "puerto rico"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1599,7 +1599,7 @@
     "checkNames": [
       "palestine"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 1
   },
   {
@@ -1608,7 +1608,7 @@
     "checkNames": [
       "portugal"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1617,7 +1617,7 @@
     "checkNames": [
       "palau"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1626,7 +1626,7 @@
     "checkNames": [
       "paraguay"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -1635,7 +1635,7 @@
     "checkNames": [
       "qatar"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1644,7 +1644,7 @@
     "checkNames": [
       "romania"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1653,7 +1653,7 @@
     "checkNames": [
       "serbia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1662,7 +1662,7 @@
     "checkNames": [
       "russia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1671,7 +1671,7 @@
     "checkNames": [
       "rwanda"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1680,7 +1680,7 @@
     "checkNames": [
       "saudi arabia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1689,7 +1689,7 @@
     "checkNames": [
       "solomon islands"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1698,7 +1698,7 @@
     "checkNames": [
       "seychelles"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1707,7 +1707,7 @@
     "checkNames": [
       "sudan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1716,7 +1716,7 @@
     "checkNames": [
       "sweden"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1725,7 +1725,7 @@
     "checkNames": [
       "singapore"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1734,7 +1734,7 @@
     "checkNames": [
       "slovenia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1743,7 +1743,7 @@
     "checkNames": [
       "slovakia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1752,7 +1752,7 @@
     "checkNames": [
       "sierra leone"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1761,7 +1761,7 @@
     "checkNames": [
       "san marino"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -1770,7 +1770,7 @@
     "checkNames": [
       "senegal"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1779,7 +1779,7 @@
     "checkNames": [
       "somalia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1788,7 +1788,7 @@
     "checkNames": [
       "suriname"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -1797,16 +1797,17 @@
     "checkNames": [
       "south sudan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
     "isoCode": "ST",
     "displayName": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
     "checkNames": [
+      "s\u00e3o tom\u00e9 and pr\u00edncipe",
       "sao tome and principe"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1815,7 +1816,7 @@
     "checkNames": [
       "el salvador"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1825,7 +1826,7 @@
       "sint maarten",
       "st maarten"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1834,7 +1835,7 @@
     "checkNames": [
       "syria"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1843,7 +1844,7 @@
     "checkNames": [
       "eswatini"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1852,7 +1853,7 @@
     "checkNames": [
       "turks and caicos islands"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -1861,7 +1862,7 @@
     "checkNames": [
       "chad"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1872,7 +1873,7 @@
       "french southern lands",
       "french southern territories"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 0
   },
   {
@@ -1881,7 +1882,7 @@
     "checkNames": [
       "togo"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1890,7 +1891,7 @@
     "checkNames": [
       "thailand"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1899,7 +1900,7 @@
     "checkNames": [
       "tajikistan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1908,7 +1909,7 @@
     "checkNames": [
       "tokelau"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -1918,7 +1919,7 @@
       "timor leste",
       "east timor"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1927,7 +1928,7 @@
     "checkNames": [
       "turkmenistan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1936,7 +1937,7 @@
     "checkNames": [
       "tunisia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -1945,7 +1946,7 @@
     "checkNames": [
       "tonga"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1955,7 +1956,7 @@
       "turkey",
       "turkiye"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -1964,7 +1965,7 @@
     "checkNames": [
       "trinidad and tobago"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -1973,7 +1974,7 @@
     "checkNames": [
       "tuvalu"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -1984,7 +1985,7 @@
       "republic of china",
       "roc"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 1
   },
   {
@@ -1993,7 +1994,7 @@
     "checkNames": [
       "tanzania"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -2002,7 +2003,7 @@
     "checkNames": [
       "ukraine"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 2
   },
   {
@@ -2011,7 +2012,7 @@
     "checkNames": [
       "uganda"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -2022,7 +2023,7 @@
       "us minor outlying islands",
       "usmoi"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -2033,7 +2034,7 @@
       "usa",
       "america"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -2042,7 +2043,7 @@
     "checkNames": [
       "uruguay"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -2051,7 +2052,7 @@
     "checkNames": [
       "uzbekistan"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -2061,7 +2062,7 @@
       "vatican city",
       "holy see"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -2069,11 +2070,11 @@
     "displayName": "Saint Vincent and the Grenadines",
     "checkNames": [
       "saint vincent and the grenadines",
-      "st vincent and the grendaines",
+      "st vincent and the grenadines",
       "saint vincent",
       "st vincent"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 3
   },
   {
@@ -2082,7 +2083,7 @@
     "checkNames": [
       "venezuela"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 5
   },
   {
@@ -2092,7 +2093,7 @@
       "british virgin islands",
       "bvi"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -2103,7 +2104,7 @@
       "us virgin islands",
       "usvi"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 3
   },
   {
@@ -2113,7 +2114,7 @@
       "vietnam",
       "viet nam"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -2122,7 +2123,7 @@
     "checkNames": [
       "vanuatu"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -2131,7 +2132,7 @@
     "checkNames": [
       "wallis and futuna"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 4
   },
   {
@@ -2140,7 +2141,7 @@
     "checkNames": [
       "samoa"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 4
   },
   {
@@ -2149,7 +2150,7 @@
     "checkNames": [
       "kosovo"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 2
   },
   {
@@ -2158,7 +2159,7 @@
     "checkNames": [
       "yemen"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 1
   },
   {
@@ -2167,7 +2168,7 @@
     "checkNames": [
       "mayotte"
     ],
-    "unMembership": 0,
+    "unMembership": "false",
     "continent": 0
   },
   {
@@ -2176,7 +2177,7 @@
     "checkNames": [
       "south africa"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -2185,7 +2186,7 @@
     "checkNames": [
       "zambia"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   },
   {
@@ -2194,7 +2195,7 @@
     "checkNames": [
       "zimbabwe"
     ],
-    "unMembership": 1,
+    "unMembership": "true",
     "continent": 0
   }
 ]
