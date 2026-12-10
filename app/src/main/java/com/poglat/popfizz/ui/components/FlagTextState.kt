@@ -5,6 +5,7 @@ package com.poglat.popfizz.ui.components
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import com.poglat.popfizz.data.FlagData
 import com.poglat.popfizz.utils.normalize
 
 class FlagTextState(
@@ -12,6 +13,7 @@ class FlagTextState(
     val formalName: String,
     val validNames: List<String>
 ) {
+    constructor(flagData: FlagData) : this(flagData.isoCode, flagData.displayName, flagData.checkNames)
     var correct by mutableStateOf(false)
         private set
     var inputText by mutableStateOf("")

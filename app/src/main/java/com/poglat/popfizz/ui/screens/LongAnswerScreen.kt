@@ -16,7 +16,7 @@ import com.poglat.popfizz.ui.components.GameTimer
 @Composable
 fun LongAnswerScreen(
     modifier: Modifier = Modifier,
-    viewModel: LongAnswerViewModel = viewModel()
+    viewModel: LongAnswerViewModel = viewModel(factory = LongAnswerViewModel.Factory)
 ) {
     Column(
         modifier = modifier
