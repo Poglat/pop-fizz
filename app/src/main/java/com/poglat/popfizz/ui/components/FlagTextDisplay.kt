@@ -6,6 +6,10 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
 
 @Composable
 fun FlagText(
@@ -24,7 +28,13 @@ fun FlagText(
     }
 
     Column {
-        Text(state.countryId)
+        AsyncImage(
+            model = ImageRequest.Builder(LocalContext.current)
+                .data("file:///android_asset/flags/${state.countryId}.svg")
+                .build(),
+            contentDescription = "flag with ISO 3166 Code ${state.countryId}",
+            contentScale = ContentScale.Crop,
+        )
         OutlinedTextField(
             readOnly = !editable,
             value = displayText,
