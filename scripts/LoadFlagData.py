@@ -59,7 +59,8 @@ WHERE {
   FILTER ( 
     ?state != wd:Q35 &&      # Denmark vs Kingdom of Denmark DK duplicate
     ?state != wd:Q40362 &&   # SADR vs West Sahara EH duplicate
-    ?state != wd:Q55         # Netherlands vs Kingdom of Netherlands NL duplicate
+    ?state != wd:Q55 &&      # Netherlands vs Kingdom of Netherlands NL duplicate
+    ?state != wd:Q192184     # St. Helena, Asc, Tristan vs UK duplicate flag
   )
   MINUS { ?codeRow pq:P582 [] .}  # Code no longer in use
   MINUS { ?state p:P576 [] . }    # Dissolved, abolished or demolished
@@ -121,7 +122,7 @@ def main():
         item['checkNames'] = [data.lower()]
 
       elif var == varIndex.UN.value:
-        item['unMembership'] = int(data == 'true')
+        item['unMembership'] = data
 
       elif var == varIndex.CONTINENT.value:
         try:
