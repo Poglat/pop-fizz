@@ -1729,16 +1729,6 @@
     "continent": 1
   },
   {
-    "isoCode": "SH",
-    "displayName": "Saint Helena, Ascension and Tristan da Cunha",
-    "checkNames": [
-      "saint helena ascension and tristan da cunha",
-      "st helena ascension and tristan da cunha"
-    ],
-    "unMembership": 0,
-    "continent": 0
-  },
-  {
     "isoCode": "SI",
     "displayName": "Slovenia",
     "checkNames": [
