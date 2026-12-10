@@ -1,0 +1,2162 @@
+[
+  {
+    "isoCode": "AD",
+    "displayName": "Andorra",
+    "checkNames": [
+      "andorra"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "AE",
+    "displayName": "United Arab Emirates",
+    "checkNames": [
+      "united arab emirates"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "AF",
+    "displayName": "Afghanistan",
+    "checkNames": [
+      "afghanistan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "AG",
+    "displayName": "Antigua and Barbuda",
+    "checkNames": [
+      "antigua and barbuda"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "AI",
+    "displayName": "Anguilla",
+    "checkNames": [
+      "anguilla"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "AL",
+    "displayName": "Albania",
+    "checkNames": [
+      "albania"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "AM",
+    "displayName": "Armenia",
+    "checkNames": [
+      "armenia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "AO",
+    "displayName": "Angola",
+    "checkNames": [
+      "angola"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "AR",
+    "displayName": "Argentina",
+    "checkNames": [
+      "argentina"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "AS",
+    "displayName": "American Samoa",
+    "checkNames": [
+      "american samoa"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "AT",
+    "displayName": "Austria",
+    "checkNames": [
+      "austria"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "AU",
+    "displayName": "Australia",
+    "checkNames": [
+      "australia"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "AW",
+    "displayName": "Aruba",
+    "checkNames": [
+      "aruba"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "AZ",
+    "displayName": "Azerbaijan",
+    "checkNames": [
+      "azerbaijan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "BA",
+    "displayName": "Bosnia and Herzegovina",
+    "checkNames": [
+      "bosnia and herzegovina"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "BB",
+    "displayName": "Barbados",
+    "checkNames": [
+      "barbados"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "BD",
+    "displayName": "Bangladesh",
+    "checkNames": [
+      "bangladesh"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "BE",
+    "displayName": "Belgium",
+    "checkNames": [
+      "belgium"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "BF",
+    "displayName": "Burkina Faso",
+    "checkNames": [
+      "burkina faso"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "BG",
+    "displayName": "Bulgaria",
+    "checkNames": [
+      "bulgaria"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "BH",
+    "displayName": "Bahrain",
+    "checkNames": [
+      "bahrain"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "BI",
+    "displayName": "Burundi",
+    "checkNames": [
+      "burundi"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "BJ",
+    "displayName": "Benin",
+    "checkNames": [
+      "benin"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "BL",
+    "displayName": "Saint Barth\u00e9lemy",
+    "checkNames": [
+      "saint barth\u00e9lemy"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "BM",
+    "displayName": "Bermuda",
+    "checkNames": [
+      "bermuda"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "BN",
+    "displayName": "Brunei",
+    "checkNames": [
+      "brunei"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "BO",
+    "displayName": "Bolivia",
+    "checkNames": [
+      "bolivia"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "BR",
+    "displayName": "Brazil",
+    "checkNames": [
+      "brazil"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "BS",
+    "displayName": "The Bahamas",
+    "checkNames": [
+      "the bahamas"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "BT",
+    "displayName": "Bhutan",
+    "checkNames": [
+      "bhutan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "NO",
+    "displayName": "Norway",
+    "checkNames": [
+      "norway"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "BW",
+    "displayName": "Botswana",
+    "checkNames": [
+      "botswana"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "BY",
+    "displayName": "Belarus",
+    "checkNames": [
+      "belarus"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "BZ",
+    "displayName": "Belize",
+    "checkNames": [
+      "belize"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "CA",
+    "displayName": "Canada",
+    "checkNames": [
+      "canada"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "CD",
+    "displayName": "Democratic Republic of the Congo",
+    "checkNames": [
+      "democratic republic of the congo"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CF",
+    "displayName": "Central African Republic",
+    "checkNames": [
+      "central african republic"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CG",
+    "displayName": "Republic of the Congo",
+    "checkNames": [
+      "republic of the congo"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CH",
+    "displayName": "Switzerland",
+    "checkNames": [
+      "switzerland"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "CI",
+    "displayName": "Ivory Coast",
+    "checkNames": [
+      "ivory coast"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CK",
+    "displayName": "Cook Islands",
+    "checkNames": [
+      "cook islands"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "CL",
+    "displayName": "Chile",
+    "checkNames": [
+      "chile"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "CM",
+    "displayName": "Cameroon",
+    "checkNames": [
+      "cameroon"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CN",
+    "displayName": "People's Republic of China",
+    "checkNames": [
+      "people's republic of china"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "CO",
+    "displayName": "Colombia",
+    "checkNames": [
+      "colombia"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "FR",
+    "displayName": "France",
+    "checkNames": [
+      "france"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "CR",
+    "displayName": "Costa Rica",
+    "checkNames": [
+      "costa rica"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "CU",
+    "displayName": "Cuba",
+    "checkNames": [
+      "cuba"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "CV",
+    "displayName": "Cape Verde",
+    "checkNames": [
+      "cape verde"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "CW",
+    "displayName": "Cura\u00e7ao",
+    "checkNames": [
+      "cura\u00e7ao"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "CX",
+    "displayName": "Christmas Island",
+    "checkNames": [
+      "christmas island"
+    ],
+    "unMembership": 0,
+    "continent": 1
+  },
+  {
+    "isoCode": "CY",
+    "displayName": "Cyprus",
+    "checkNames": [
+      "cyprus"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "CZ",
+    "displayName": "Czech Republic",
+    "checkNames": [
+      "czech republic"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "DE",
+    "displayName": "Germany",
+    "checkNames": [
+      "germany"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "DG",
+    "displayName": "Diego Garcia",
+    "checkNames": [
+      "diego garcia"
+    ],
+    "unMembership": 0,
+    "continent": 0
+  },
+  {
+    "isoCode": "DJ",
+    "displayName": "Djibouti",
+    "checkNames": [
+      "djibouti"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "DK",
+    "displayName": "Kingdom of Denmark",
+    "checkNames": [
+      "kingdom of denmark"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "DM",
+    "displayName": "Dominica",
+    "checkNames": [
+      "dominica"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "DO",
+    "displayName": "Dominican Republic",
+    "checkNames": [
+      "dominican republic"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "DZ",
+    "displayName": "Algeria",
+    "checkNames": [
+      "algeria"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "EC",
+    "displayName": "Ecuador",
+    "checkNames": [
+      "ecuador"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "EE",
+    "displayName": "Estonia",
+    "checkNames": [
+      "estonia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "EG",
+    "displayName": "Egypt",
+    "checkNames": [
+      "egypt"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "ER",
+    "displayName": "Eritrea",
+    "checkNames": [
+      "eritrea"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "ES",
+    "displayName": "Spain",
+    "checkNames": [
+      "spain"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "ET",
+    "displayName": "Ethiopia",
+    "checkNames": [
+      "ethiopia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "FI",
+    "displayName": "Finland",
+    "checkNames": [
+      "finland"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "FJ",
+    "displayName": "Fiji",
+    "checkNames": [
+      "fiji"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "FK",
+    "displayName": "Falkland Islands",
+    "checkNames": [
+      "falkland islands"
+    ],
+    "unMembership": 0,
+    "continent": 5
+  },
+  {
+    "isoCode": "FM",
+    "displayName": "Federated States of Micronesia",
+    "checkNames": [
+      "federated states of micronesia"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "FO",
+    "displayName": "Faroe Islands",
+    "checkNames": [
+      "faroe islands"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "GA",
+    "displayName": "Gabon",
+    "checkNames": [
+      "gabon"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GB",
+    "displayName": "United Kingdom",
+    "checkNames": [
+      "united kingdom"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "GD",
+    "displayName": "Grenada",
+    "checkNames": [
+      "grenada"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "GE",
+    "displayName": "Georgia",
+    "checkNames": [
+      "georgia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "GG",
+    "displayName": "Guernsey",
+    "checkNames": [
+      "guernsey"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "GH",
+    "displayName": "Ghana",
+    "checkNames": [
+      "ghana"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GI",
+    "displayName": "Gibraltar",
+    "checkNames": [
+      "gibraltar"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "GL",
+    "displayName": "Greenland",
+    "checkNames": [
+      "greenland"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "GM",
+    "displayName": "The Gambia",
+    "checkNames": [
+      "the gambia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GN",
+    "displayName": "Guinea",
+    "checkNames": [
+      "guinea"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GP",
+    "displayName": "Guadeloupe",
+    "checkNames": [
+      "guadeloupe"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "GQ",
+    "displayName": "Equatorial Guinea",
+    "checkNames": [
+      "equatorial guinea"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GR",
+    "displayName": "Greece",
+    "checkNames": [
+      "greece"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "GS",
+    "displayName": "South Georgia and the South Sandwich Islands",
+    "checkNames": [
+      "south georgia and the south sandwich islands"
+    ],
+    "unMembership": 0,
+    "continent": 5
+  },
+  {
+    "isoCode": "GT",
+    "displayName": "Guatemala",
+    "checkNames": [
+      "guatemala"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "GU",
+    "displayName": "Guam",
+    "checkNames": [
+      "guam"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "GW",
+    "displayName": "Guinea-Bissau",
+    "checkNames": [
+      "guinea-bissau"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "GY",
+    "displayName": "Guyana",
+    "checkNames": [
+      "guyana"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "HK",
+    "displayName": "Hong Kong",
+    "checkNames": [
+      "hong kong"
+    ],
+    "unMembership": 0,
+    "continent": 1
+  },
+  {
+    "isoCode": "HN",
+    "displayName": "Honduras",
+    "checkNames": [
+      "honduras"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "HR",
+    "displayName": "Croatia",
+    "checkNames": [
+      "croatia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "HT",
+    "displayName": "Haiti",
+    "checkNames": [
+      "haiti"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "HU",
+    "displayName": "Hungary",
+    "checkNames": [
+      "hungary"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "ID",
+    "displayName": "Indonesia",
+    "checkNames": [
+      "indonesia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "IE",
+    "displayName": "Ireland",
+    "checkNames": [
+      "ireland"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "IL",
+    "displayName": "Israel",
+    "checkNames": [
+      "israel"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "IM",
+    "displayName": "Isle of Man",
+    "checkNames": [
+      "isle of man"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "IN",
+    "displayName": "India",
+    "checkNames": [
+      "india"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "IO",
+    "displayName": "British Indian Ocean Territory",
+    "checkNames": [
+      "british indian ocean territory"
+    ],
+    "unMembership": 0,
+    "continent": 0
+  },
+  {
+    "isoCode": "IQ",
+    "displayName": "Iraq",
+    "checkNames": [
+      "iraq"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "IR",
+    "displayName": "Iran",
+    "checkNames": [
+      "iran"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "IS",
+    "displayName": "Iceland",
+    "checkNames": [
+      "iceland"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "IT",
+    "displayName": "Italy",
+    "checkNames": [
+      "italy"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "JE",
+    "displayName": "Jersey",
+    "checkNames": [
+      "jersey"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "JM",
+    "displayName": "Jamaica",
+    "checkNames": [
+      "jamaica"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "JO",
+    "displayName": "Jordan",
+    "checkNames": [
+      "jordan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "JP",
+    "displayName": "Japan",
+    "checkNames": [
+      "japan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KE",
+    "displayName": "Kenya",
+    "checkNames": [
+      "kenya"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "KG",
+    "displayName": "Kyrgyzstan",
+    "checkNames": [
+      "kyrgyzstan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KH",
+    "displayName": "Cambodia",
+    "checkNames": [
+      "cambodia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KI",
+    "displayName": "Kiribati",
+    "checkNames": [
+      "kiribati"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "KM",
+    "displayName": "Comoros",
+    "checkNames": [
+      "comoros"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "KN",
+    "displayName": "Saint Kitts and Nevis",
+    "checkNames": [
+      "saint kitts and nevis"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "KP",
+    "displayName": "North Korea",
+    "checkNames": [
+      "north korea"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KR",
+    "displayName": "South Korea",
+    "checkNames": [
+      "south korea"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KW",
+    "displayName": "Kuwait",
+    "checkNames": [
+      "kuwait"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "KY",
+    "displayName": "Cayman Islands",
+    "checkNames": [
+      "cayman islands"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "KZ",
+    "displayName": "Kazakhstan",
+    "checkNames": [
+      "kazakhstan"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "LA",
+    "displayName": "Laos",
+    "checkNames": [
+      "laos"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "LB",
+    "displayName": "Lebanon",
+    "checkNames": [
+      "lebanon"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "LC",
+    "displayName": "Saint Lucia",
+    "checkNames": [
+      "saint lucia"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "LI",
+    "displayName": "Liechtenstein",
+    "checkNames": [
+      "liechtenstein"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "LK",
+    "displayName": "Sri Lanka",
+    "checkNames": [
+      "sri lanka"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "LR",
+    "displayName": "Liberia",
+    "checkNames": [
+      "liberia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "LS",
+    "displayName": "Lesotho",
+    "checkNames": [
+      "lesotho"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "LT",
+    "displayName": "Lithuania",
+    "checkNames": [
+      "lithuania"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "LU",
+    "displayName": "Luxembourg",
+    "checkNames": [
+      "luxembourg"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "LV",
+    "displayName": "Latvia",
+    "checkNames": [
+      "latvia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "LY",
+    "displayName": "Libya",
+    "checkNames": [
+      "libya"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MA",
+    "displayName": "Morocco",
+    "checkNames": [
+      "morocco"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MC",
+    "displayName": "Monaco",
+    "checkNames": [
+      "monaco"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "MD",
+    "displayName": "Moldova",
+    "checkNames": [
+      "moldova"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "ME",
+    "displayName": "Montenegro",
+    "checkNames": [
+      "montenegro"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "MG",
+    "displayName": "Madagascar",
+    "checkNames": [
+      "madagascar"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MH",
+    "displayName": "Marshall Islands",
+    "checkNames": [
+      "marshall islands"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "MK",
+    "displayName": "North Macedonia",
+    "checkNames": [
+      "north macedonia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "ML",
+    "displayName": "Mali",
+    "checkNames": [
+      "mali"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MM",
+    "displayName": "Myanmar",
+    "checkNames": [
+      "myanmar"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "MN",
+    "displayName": "Mongolia",
+    "checkNames": [
+      "mongolia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "MO",
+    "displayName": "Macau",
+    "checkNames": [
+      "macau"
+    ],
+    "unMembership": 0,
+    "continent": 1
+  },
+  {
+    "isoCode": "MP",
+    "displayName": "Northern Mariana Islands",
+    "checkNames": [
+      "northern mariana islands"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "MQ",
+    "displayName": "Martinique",
+    "checkNames": [
+      "martinique"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "MR",
+    "displayName": "Mauritania",
+    "checkNames": [
+      "mauritania"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MS",
+    "displayName": "Montserrat",
+    "checkNames": [
+      "montserrat"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "MT",
+    "displayName": "Malta",
+    "checkNames": [
+      "malta"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "MU",
+    "displayName": "Mauritius",
+    "checkNames": [
+      "mauritius"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MV",
+    "displayName": "Maldives",
+    "checkNames": [
+      "maldives"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "MW",
+    "displayName": "Malawi",
+    "checkNames": [
+      "malawi"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "MX",
+    "displayName": "Mexico",
+    "checkNames": [
+      "mexico"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "MY",
+    "displayName": "Malaysia",
+    "checkNames": [
+      "malaysia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "MZ",
+    "displayName": "Mozambique",
+    "checkNames": [
+      "mozambique"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "NA",
+    "displayName": "Namibia",
+    "checkNames": [
+      "namibia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "NC",
+    "displayName": "New Caledonia",
+    "checkNames": [
+      "new caledonia"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "NE",
+    "displayName": "Niger",
+    "checkNames": [
+      "niger"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "NF",
+    "displayName": "Norfolk Island",
+    "checkNames": [
+      "norfolk island"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "NG",
+    "displayName": "Nigeria",
+    "checkNames": [
+      "nigeria"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "NI",
+    "displayName": "Nicaragua",
+    "checkNames": [
+      "nicaragua"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "NL",
+    "displayName": "Kingdom of the Netherlands",
+    "checkNames": [
+      "kingdom of the netherlands"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "NP",
+    "displayName": "Nepal",
+    "checkNames": [
+      "nepal"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "NR",
+    "displayName": "Nauru",
+    "checkNames": [
+      "nauru"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "NU",
+    "displayName": "Niue",
+    "checkNames": [
+      "niue"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "NZ",
+    "displayName": "New Zealand",
+    "checkNames": [
+      "new zealand"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "OM",
+    "displayName": "Oman",
+    "checkNames": [
+      "oman"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "PA",
+    "displayName": "Panama",
+    "checkNames": [
+      "panama"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "PE",
+    "displayName": "Peru",
+    "checkNames": [
+      "peru"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "PF",
+    "displayName": "French Polynesia",
+    "checkNames": [
+      "french polynesia"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "PG",
+    "displayName": "Papua New Guinea",
+    "checkNames": [
+      "papua new guinea"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "PH",
+    "displayName": "Philippines",
+    "checkNames": [
+      "philippines"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "PK",
+    "displayName": "Pakistan",
+    "checkNames": [
+      "pakistan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "PL",
+    "displayName": "Poland",
+    "checkNames": [
+      "poland"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "PM",
+    "displayName": "Saint Pierre and Miquelon",
+    "checkNames": [
+      "saint pierre and miquelon"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "PN",
+    "displayName": "Pitcairn Islands",
+    "checkNames": [
+      "pitcairn islands"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "PR",
+    "displayName": "Puerto Rico",
+    "checkNames": [
+      "puerto rico"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "PS",
+    "displayName": "Palestine",
+    "checkNames": [
+      "palestine"
+    ],
+    "unMembership": 0,
+    "continent": 1
+  },
+  {
+    "isoCode": "PT",
+    "displayName": "Portugal",
+    "checkNames": [
+      "portugal"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "PW",
+    "displayName": "Palau",
+    "checkNames": [
+      "palau"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "PY",
+    "displayName": "Paraguay",
+    "checkNames": [
+      "paraguay"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "QA",
+    "displayName": "Qatar",
+    "checkNames": [
+      "qatar"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "RO",
+    "displayName": "Romania",
+    "checkNames": [
+      "romania"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "RS",
+    "displayName": "Serbia",
+    "checkNames": [
+      "serbia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "RU",
+    "displayName": "Russia",
+    "checkNames": [
+      "russia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "RW",
+    "displayName": "Rwanda",
+    "checkNames": [
+      "rwanda"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SA",
+    "displayName": "Saudi Arabia",
+    "checkNames": [
+      "saudi arabia"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "SB",
+    "displayName": "Solomon Islands",
+    "checkNames": [
+      "solomon islands"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "SC",
+    "displayName": "Seychelles",
+    "checkNames": [
+      "seychelles"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SD",
+    "displayName": "Sudan",
+    "checkNames": [
+      "sudan"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SE",
+    "displayName": "Sweden",
+    "checkNames": [
+      "sweden"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "SG",
+    "displayName": "Singapore",
+    "checkNames": [
+      "singapore"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "SH",
+    "displayName": "Saint Helena, Ascension and Tristan da Cunha",
+    "checkNames": [
+      "saint helena, ascension and tristan da cunha"
+    ],
+    "unMembership": 0,
+    "continent": 0
+  },
+  {
+    "isoCode": "SI",
+    "displayName": "Slovenia",
+    "checkNames": [
+      "slovenia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "SK",
+    "displayName": "Slovakia",
+    "checkNames": [
+      "slovakia"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "SL",
+    "displayName": "Sierra Leone",
+    "checkNames": [
+      "sierra leone"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SM",
+    "displayName": "San Marino",
+    "checkNames": [
+      "san marino"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "SN",
+    "displayName": "Senegal",
+    "checkNames": [
+      "senegal"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SO",
+    "displayName": "Somalia",
+    "checkNames": [
+      "somalia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SR",
+    "displayName": "Suriname",
+    "checkNames": [
+      "suriname"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "SS",
+    "displayName": "South Sudan",
+    "checkNames": [
+      "south sudan"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "ST",
+    "displayName": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "checkNames": [
+      "s\u00e3o tom\u00e9 and pr\u00edncipe"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "SV",
+    "displayName": "El Salvador",
+    "checkNames": [
+      "el salvador"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "SX",
+    "displayName": "Sint Maarten",
+    "checkNames": [
+      "sint maarten"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "SY",
+    "displayName": "Syria",
+    "checkNames": [
+      "syria"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "SZ",
+    "displayName": "Eswatini",
+    "checkNames": [
+      "eswatini"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "TC",
+    "displayName": "Turks and Caicos Islands",
+    "checkNames": [
+      "turks and caicos islands"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "TD",
+    "displayName": "Chad",
+    "checkNames": [
+      "chad"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "TF",
+    "displayName": "French Southern and Antarctic Lands",
+    "checkNames": [
+      "french southern and antarctic lands"
+    ],
+    "unMembership": 0,
+    "continent": 0
+  },
+  {
+    "isoCode": "TG",
+    "displayName": "Togo",
+    "checkNames": [
+      "togo"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "TH",
+    "displayName": "Thailand",
+    "checkNames": [
+      "thailand"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "TJ",
+    "displayName": "Tajikistan",
+    "checkNames": [
+      "tajikistan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "TK",
+    "displayName": "Tokelau",
+    "checkNames": [
+      "tokelau"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "TL",
+    "displayName": "Timor-Leste",
+    "checkNames": [
+      "timor-leste"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "TM",
+    "displayName": "Turkmenistan",
+    "checkNames": [
+      "turkmenistan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "TN",
+    "displayName": "Tunisia",
+    "checkNames": [
+      "tunisia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "TO",
+    "displayName": "Tonga",
+    "checkNames": [
+      "tonga"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "TR",
+    "displayName": "Turkey",
+    "checkNames": [
+      "turkey"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "TT",
+    "displayName": "Trinidad and Tobago",
+    "checkNames": [
+      "trinidad and tobago"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "TV",
+    "displayName": "Tuvalu",
+    "checkNames": [
+      "tuvalu"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "TW",
+    "displayName": "Taiwan",
+    "checkNames": [
+      "taiwan"
+    ],
+    "unMembership": 0,
+    "continent": 1
+  },
+  {
+    "isoCode": "TZ",
+    "displayName": "Tanzania",
+    "checkNames": [
+      "tanzania"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "UA",
+    "displayName": "Ukraine",
+    "checkNames": [
+      "ukraine"
+    ],
+    "unMembership": 1,
+    "continent": 2
+  },
+  {
+    "isoCode": "UG",
+    "displayName": "Uganda",
+    "checkNames": [
+      "uganda"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "UM",
+    "displayName": "United States Minor Outlying Islands",
+    "checkNames": [
+      "united states minor outlying islands"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "US",
+    "displayName": "United States",
+    "checkNames": [
+      "united states"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "UY",
+    "displayName": "Uruguay",
+    "checkNames": [
+      "uruguay"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "UZ",
+    "displayName": "Uzbekistan",
+    "checkNames": [
+      "uzbekistan"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "VA",
+    "displayName": "Vatican City",
+    "checkNames": [
+      "vatican city"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "VC",
+    "displayName": "Saint Vincent and the Grenadines",
+    "checkNames": [
+      "saint vincent and the grenadines"
+    ],
+    "unMembership": 1,
+    "continent": 3
+  },
+  {
+    "isoCode": "VE",
+    "displayName": "Venezuela",
+    "checkNames": [
+      "venezuela"
+    ],
+    "unMembership": 1,
+    "continent": 5
+  },
+  {
+    "isoCode": "VG",
+    "displayName": "British Virgin Islands",
+    "checkNames": [
+      "british virgin islands"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "VI",
+    "displayName": "United States Virgin Islands",
+    "checkNames": [
+      "united states virgin islands"
+    ],
+    "unMembership": 0,
+    "continent": 3
+  },
+  {
+    "isoCode": "VN",
+    "displayName": "Vietnam",
+    "checkNames": [
+      "vietnam"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "VU",
+    "displayName": "Vanuatu",
+    "checkNames": [
+      "vanuatu"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "WF",
+    "displayName": "Wallis and Futuna",
+    "checkNames": [
+      "wallis and futuna"
+    ],
+    "unMembership": 0,
+    "continent": 4
+  },
+  {
+    "isoCode": "WS",
+    "displayName": "Samoa",
+    "checkNames": [
+      "samoa"
+    ],
+    "unMembership": 1,
+    "continent": 4
+  },
+  {
+    "isoCode": "XK",
+    "displayName": "Kosovo",
+    "checkNames": [
+      "kosovo"
+    ],
+    "unMembership": 0,
+    "continent": 2
+  },
+  {
+    "isoCode": "YE",
+    "displayName": "Yemen",
+    "checkNames": [
+      "yemen"
+    ],
+    "unMembership": 1,
+    "continent": 1
+  },
+  {
+    "isoCode": "YT",
+    "displayName": "Mayotte",
+    "checkNames": [
+      "mayotte"
+    ],
+    "unMembership": 0,
+    "continent": 0
+  },
+  {
+    "isoCode": "ZA",
+    "displayName": "South Africa",
+    "checkNames": [
+      "south africa"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "ZM",
+    "displayName": "Zambia",
+    "checkNames": [
+      "zambia"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  },
+  {
+    "isoCode": "ZW",
+    "displayName": "Zimbabwe",
+    "checkNames": [
+      "zimbabwe"
+    ],
+    "unMembership": 1,
+    "continent": 0
+  }
+]
