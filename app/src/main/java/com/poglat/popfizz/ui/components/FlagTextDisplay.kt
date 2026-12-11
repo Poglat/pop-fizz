@@ -2,21 +2,30 @@
 // Copyright (c) 2026 Poglat
 package com.poglat.popfizz.ui.components
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 
 @Composable
 fun FlagText(
     state: FlagTextState,
-    timeUp: Boolean
+    timeUp: Boolean,
+    modifier: Modifier = Modifier
 ) {
     var editable = false
     var displayText = state.formalName
@@ -29,8 +38,22 @@ fun FlagText(
         displayText = state.inputText
     }
 
-    Column {
+    Column( //todo: theme
+        modifier = modifier
+            .background(Color(0xFF995ffc))
+            .padding(10.dp)
+            .fillMaxWidth()
+        ,
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ){
         AsyncImage(
+            modifier = Modifier
+                .height(200.dp)
+                .background(Color(0xff692fef))
+                .padding(10.dp)
+                .fillMaxWidth()
+            ,
             model = ImageRequest.Builder(LocalContext.current)
                 .data("file:///android_asset/flags/${state.countryId}.svg")
                 .build(),
@@ -38,6 +61,7 @@ fun FlagText(
             contentScale = ContentScale.Fit,
         )
         OutlinedTextField(
+            modifier = Modifier.fillMaxWidth(),
             readOnly = !editable,
             value = displayText,
             colors = OutlinedTextFieldDefaults.colors(
@@ -46,9 +70,18 @@ fun FlagText(
             ),
             onValueChange = { state.updateInput(it) }
         )
-        Text(
-            if(state.correct) "Correct"
-            else "Incorrect"
-        )
     }
+}
+
+@Preview
+@Composable
+private fun FlagTextPreview() {
+    FlagText(
+        FlagTextState(
+            "AD",
+            "Andorra",
+            listOf("andorra")
+        ),
+        false
+    )
 }
