@@ -152,6 +152,9 @@ def main():
         item['continent'] = i
 
       elif var == varIndex.FLAG.value:
+        if item['isoCode'] == 'AF': # Match UN recognized state
+          data = "https://upload.wikimedia.org/wikipedia/commons/3/3f/dummySpecial:FilePath/Flag_of_Afghanistan_%282004%E2%80%932021%2C_variant%29.svg"
+        
         data = data.split("Special:FilePath/")[1]
         flag_files.append(data)
         item['flag'] = data # removed in cleaning duplicates
