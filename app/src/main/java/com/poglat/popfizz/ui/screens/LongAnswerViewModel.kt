@@ -12,6 +12,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.poglat.popfizz.PopFizzApplication
 import com.poglat.popfizz.data.FlagRepository
+import com.poglat.popfizz.data.GameOptions
 import com.poglat.popfizz.ui.components.FlagTextState
 import com.poglat.popfizz.ui.components.GameTimerState
 
@@ -19,8 +20,9 @@ import com.poglat.popfizz.ui.components.GameTimerState
 class LongAnswerViewModel (
     flagRepository: FlagRepository
 ): ViewModel() {
-    val flagStates = flagRepository.flags.map { FlagTextState(it) }
-    val totalTime = 67
+    val gameOptions = GameOptions() // todo: read from SavedStateHandle
+    val flagStates = flagRepository.filter(gameOptions).map { FlagTextState(it) }
+    val totalTime = gameOptions.timeSeconds
 
     val totalFlags = flagStates.size
     val correctCount by derivedStateOf{ flagStates.count { it.correct } }

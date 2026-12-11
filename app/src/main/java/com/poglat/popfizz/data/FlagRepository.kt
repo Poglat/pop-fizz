@@ -6,4 +6,17 @@ import android.content.Context
 
 class FlagRepository (context: Context) {
     val flags = loadJSON(context)
+
+    fun filter(gameOptions: GameOptions): List<FlagData> {
+        val filteredList = mutableListOf<FlagData>()
+
+        for (data in flags) {
+            if(
+                (((gameOptions.validContinents shr data.continent) and 1) != 0) &&
+                (data.unMembership || ! gameOptions.forceUn)
+                )
+            { filteredList += data }
+        }
+        return filteredList
+    }
 }
