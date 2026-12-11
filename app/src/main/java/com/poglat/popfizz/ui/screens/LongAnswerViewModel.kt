@@ -51,4 +51,8 @@ class LongAnswerViewModel (
 
         flagStates.shuffle()
     }
+
+    fun giveUp() {
+        timeState.stop()
+    }
 }
