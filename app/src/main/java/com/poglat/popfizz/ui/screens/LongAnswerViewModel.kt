@@ -5,6 +5,7 @@ package com.poglat.popfizz.ui.screens
 
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.toMutableStateList
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
@@ -21,7 +22,9 @@ class LongAnswerViewModel (
     flagRepository: FlagRepository
 ): ViewModel() {
     val gameOptions = GameOptions() // todo: read from SavedStateHandle
-    val flagStates = flagRepository.filter(gameOptions).map { FlagTextState(it) }
+    val flagStates = flagRepository.filter(gameOptions)
+        .map{ FlagTextState(it) }.
+        toMutableStateList()
     val totalTime = gameOptions.timeSeconds
 
     val totalFlags = flagStates.size
@@ -37,5 +40,15 @@ class LongAnswerViewModel (
                 )
             }
         }
+    }
+
+    fun reset() {
+        for (flagState in flagStates) {
+            flagState.reset()
+        }
+
+        timeState.reset()
+
+        flagStates.shuffle()
     }
 }

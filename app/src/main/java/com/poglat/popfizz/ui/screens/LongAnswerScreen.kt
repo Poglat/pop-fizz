@@ -19,6 +19,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.ui.components.Counter
 import com.poglat.popfizz.ui.components.FlagText
 import com.poglat.popfizz.ui.components.GameTimer
+import com.poglat.popfizz.ui.components.ResetButton
 
 @Composable
 fun LongAnswerScreen(
@@ -30,6 +31,7 @@ fun LongAnswerScreen(
         Row {
             Counter(viewModel.correctCount, viewModel.totalFlags)
             GameTimer(viewModel.timeState)
+            ResetButton { viewModel.reset() }
         }
         LazyColumn (
             modifier = Modifier

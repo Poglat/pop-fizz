@@ -33,4 +33,9 @@ class FlagTextState(
         inputText = newText
         checkName(inputText)
     }
+
+    fun reset() {
+        correct = false
+        updateInput("")
+    }
 }
