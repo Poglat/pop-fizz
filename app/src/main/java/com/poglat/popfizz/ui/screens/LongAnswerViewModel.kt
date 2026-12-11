@@ -23,12 +23,14 @@ class LongAnswerViewModel (
 ): ViewModel() {
     val gameOptions = GameOptions() // todo: read from SavedStateHandle
     val flagStates = flagRepository.filter(gameOptions)
-        .map{ FlagTextState(it) }.
+        .map{ FlagTextState(it, {checkVictory()}) }.
         toMutableStateList()
     val totalTime = gameOptions.timeSeconds
 
     val totalFlags = flagStates.size
     val correctCount by derivedStateOf{ flagStates.count { it.correct } }
+    val victory by derivedStateOf { totalFlags == correctCount && correctCount != 0 }
+
     val timeState = GameTimerState(totalTime)
 
     companion object {
@@ -54,5 +56,9 @@ class LongAnswerViewModel (
 
     fun giveUp() {
         timeState.stop()
+    }
+
+    fun checkVictory() {
+        if (victory) timeState.stop()
     }
 }

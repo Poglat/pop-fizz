@@ -11,9 +11,10 @@ import com.poglat.popfizz.utils.normalize
 class FlagTextState(
     val countryId: String,
     val formalName: String,
-    val validNames: List<String>
+    val validNames: List<String>,
+    val checkFun: () -> Unit
 ) {
-    constructor(flagData: FlagData) : this(flagData.isoCode, flagData.displayName, flagData.checkNames)
+    constructor(flagData: FlagData, checkFun: () -> Unit) : this(flagData.isoCode, flagData.displayName, flagData.checkNames, checkFun)
     var correct by mutableStateOf(false)
         private set
     var inputText by mutableStateOf("")
@@ -24,6 +25,7 @@ class FlagTextState(
         for (name in validNames) {
             if (name == checkText) {
                 correct = true
+                checkFun()
                 return
             }
         }

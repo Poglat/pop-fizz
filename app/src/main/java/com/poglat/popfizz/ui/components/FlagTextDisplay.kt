@@ -80,7 +80,8 @@ private fun FlagTextPreview() {
         FlagTextState(
             "AD",
             "Andorra",
-            listOf("andorra")
+            listOf("andorra"),
+            {}
         ),
         false
     )
