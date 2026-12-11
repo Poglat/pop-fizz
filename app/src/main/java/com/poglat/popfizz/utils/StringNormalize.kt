@@ -6,6 +6,7 @@ val whitespace = Regex("\\s+")
 
 fun String.normalize(): String {
     return this.lowercase()
+        .replace("-", " ")
         .trim()
         .replace(whitespace, " ")
 }

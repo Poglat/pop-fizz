@@ -1,0 +1,75 @@
+{
+    "AE": ["uae"],
+    "BA": ["bosnia"],
+    "BL": [
+        "saint barthelemy",
+        "st barthelemy"
+    ],
+    "BS": ["bahamas"],
+    "CD": [
+        "congo democratic republic",
+        "dr congo",
+        "congo kinshasa"
+    ],
+    "CF": ["car"],
+    "CG": [
+        "congo republic",
+        "congo brazzaville"
+    ],
+    "CI": ["cote divoire"],
+    "CN": ["china"],
+    "CV": ["cabo verde"],
+    "CW": ["curacao"],
+    "CZ": ["czechia"],
+    "DK": ["denmark"],
+    "FM": ["micronesia"],
+    "GB": ["uk"],
+    "GM": ["gambia"],
+    "GS": [
+        "south georgia",
+        "sgssi"
+    ],
+    "IO": ["biot"],
+    "KN": ["st kitts and nevis"],
+    "LC": ["st lucia"],
+    "MK": ["macedonia"],
+    "MO": ["macao"],
+    "NC": [
+        "kanak",
+        "flnks"
+    ],
+    "NL": ["netherlands"],
+    "PM": ["st pierre and miquelon"],
+    "ST": ["sao tome and principe"],
+    "SX": ["st maarten"],
+    "TF": [
+        "french southern lands",
+        "french southern territories"
+    ],
+    "TL": ["east timor"],
+    "TR": ["turkiye"],
+    "TW": [
+        "republic of china",
+        "roc"
+    ],
+    "UM": [
+        "us minor outlying islands",
+        "usmoi"
+    ],
+    "US": [
+        "usa",
+        "america"
+    ],
+    "VA": ["holy see"],
+    "VC": [
+        "st vincent and the grenadines",
+        "saint vincent",
+        "st vincent"
+    ],
+    "VG": ["bvi"],
+    "VI": [
+        "us virgin islands",
+        "usvi"
+    ],
+    "VN": ["viet nam"]
+}

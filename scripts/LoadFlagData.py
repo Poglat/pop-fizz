@@ -60,7 +60,8 @@ WHERE {
     ?state != wd:Q35 &&      # Denmark vs Kingdom of Denmark DK duplicate
     ?state != wd:Q40362 &&   # SADR vs West Sahara EH duplicate
     ?state != wd:Q55 &&      # Netherlands vs Kingdom of Netherlands NL duplicate
-    ?state != wd:Q192184     # St. Helena, Asc, Tristan vs UK duplicate flag
+    ?state != wd:Q192184 &&  # St. Helena, Asc, Tristan vs UK duplicate flag
+    ?state != wd:Q16645      # US Minor Outlying Islands vs US duplicate flag
   )
   MINUS { ?codeRow pq:P582 [] .}  # Code no longer in use
   MINUS { ?state p:P576 [] . }    # Dissolved, abolished or demolished
@@ -109,6 +110,11 @@ def main():
 
   cleanedData = []
   flag_files = []
+  extra_names = {}
+
+  with open ("ValidNames.json", "r") as f:
+    extra_names = json.loads(f.read())
+
   for entity in rawJSON['results']['bindings']:
     item = {}
     for var in range(len(vars)):
@@ -119,7 +125,11 @@ def main():
       
       elif var == varIndex.NAME.value:
         item['displayName'] = data
-        item['checkNames'] = [data.lower()]
+        item['checkNames'] = [data.lower().replace("-", " ")]
+
+        if item['isoCode'] in extra_names.keys():
+          for name in extra_names[item['isoCode']]:
+            item['checkNames'].append(name)
 
       elif var == varIndex.UN.value:
         item['unMembership'] = data

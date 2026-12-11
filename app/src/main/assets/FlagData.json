@@ -212,7 +212,9 @@
     "isoCode": "BL",
     "displayName": "Saint Barth\u00e9lemy",
     "checkNames": [
-      "saint barth\u00e9lemy"
+      "saint barth\u00e9lemy",
+      "saint barthelemy",
+      "st barthelemy"
     ],
     "unMembership": "false",
     "continent": 3
@@ -322,6 +324,7 @@
     "displayName": "Democratic Republic of the Congo",
     "checkNames": [
       "democratic republic of the congo",
+      "congo democratic republic",
       "dr congo",
       "congo kinshasa"
     ],
@@ -1571,7 +1574,7 @@
     "checkNames": [
       "saint pierre and miquelon",
       "st pierre and miquelon"
-        ],
+    ],
     "unMembership": "false",
     "continent": 3
   },
@@ -2014,17 +2017,6 @@
     ],
     "unMembership": "true",
     "continent": 0
-  },
-  {
-    "isoCode": "UM",
-    "displayName": "United States Minor Outlying Islands",
-    "checkNames": [
-      "united states minor outlying islands",
-      "us minor outlying islands",
-      "usmoi"
-    ],
-    "unMembership": "false",
-    "continent": 4
   },
   {
     "isoCode": "US",
