@@ -12,32 +12,31 @@ class FlagTextState(
     val countryId: String,
     val formalName: String,
     val validNames: List<String>,
-    val checkFun: () -> Unit
 ) {
-    constructor(flagData: FlagData, checkFun: () -> Unit) : this(flagData.isoCode, flagData.displayName, flagData.checkNames, checkFun)
+    constructor(flagData: FlagData) : this(flagData.isoCode, flagData.displayName, flagData.checkNames)
     var correct by mutableStateOf(false)
         private set
     var inputText by mutableStateOf("")
         private set
 
-    fun checkName(inText: String) {
+    fun checkName(inText: String): Boolean {
         val checkText = inText.normalize()
         for (name in validNames) {
             if (name == checkText) {
                 correct = true
-                checkFun()
-                return
+                return true
             }
         }
+        correct = false
+        return false
     }
 
-    fun updateInput(newText: String) {
+    fun updateInput(newText: String): Boolean {
         inputText = newText
-        checkName(inputText)
+        return checkName(inputText)
     }
 
     fun reset() {
-        correct = false
         updateInput("")
     }
 }

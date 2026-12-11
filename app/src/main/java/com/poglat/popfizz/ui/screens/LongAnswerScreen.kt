@@ -45,7 +45,11 @@ fun LongAnswerScreen(
             horizontalAlignment = Alignment.CenterHorizontally
         ){
             items(viewModel.flagStates) { flagState ->
-                FlagText(flagState, viewModel.timeState.timeUp)
+                FlagText(
+                    flagState,
+                    viewModel.timeState.timeUp,
+                    {viewModel.onCorrectAnswer()}
+                )
             }
         }
     }

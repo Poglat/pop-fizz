@@ -25,6 +25,7 @@ import coil3.request.ImageRequest
 fun FlagText(
     state: FlagTextState,
     timeUp: Boolean,
+    onCorrect: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var editable = false
@@ -68,7 +69,7 @@ fun FlagText(
                 unfocusedContainerColor = backColor,
                 focusedContainerColor = backColor
             ),
-            onValueChange = { state.updateInput(it) }
+            onValueChange = { if (state.updateInput(it)) onCorrect() }
         )
     }
 }
@@ -80,9 +81,9 @@ private fun FlagTextPreview() {
         FlagTextState(
             "AD",
             "Andorra",
-            listOf("andorra"),
-            {}
+            listOf("andorra")
         ),
-        false
+        false,
+        {}
     )
 }
