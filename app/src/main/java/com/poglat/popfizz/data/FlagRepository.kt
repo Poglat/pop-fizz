@@ -17,6 +17,6 @@ class FlagRepository (context: Context) {
                 )
             { filteredList += data }
         }
-        return filteredList
+        return filteredList.shuffled()
     }
 }
