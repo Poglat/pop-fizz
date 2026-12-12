@@ -58,7 +58,19 @@ class LongAnswerViewModel (
         timeState.stop()
     }
 
-    fun onCorrectAnswer() {
-        if (victory) timeState.stop()
+    // stops timer if needed, otherwise returns index of the next flag to be scrolled to
+    fun onCorrectAnswer(flagIndex: Int): Int? { // index to scroll to
+        if (victory) {
+            timeState.stop()
+            return null
+        }
+
+        var checkIndex = flagIndex
+        do {
+            checkIndex++
+            checkIndex %= totalFlags
+            if (!flagStates[checkIndex].correct) return checkIndex
+        } while (checkIndex != flagIndex) // if somehow the checks fail or all are correct don't loop forever
+        return null
     }
 }

@@ -10,10 +10,13 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.ui.components.Counter
@@ -21,21 +24,33 @@ import com.poglat.popfizz.ui.components.FlagText
 import com.poglat.popfizz.ui.components.GameTimer
 import com.poglat.popfizz.ui.components.GiveUpButton
 import com.poglat.popfizz.ui.components.ResetButton
+import kotlinx.coroutines.launch
+import kotlin.math.abs
 
 @Composable
 fun LongAnswerScreen(
     modifier: Modifier = Modifier,
     viewModel: LongAnswerViewModel = viewModel(factory = LongAnswerViewModel.Factory)
 ) {
+    val lazyState = rememberLazyListState()
+    val coroutineScope = rememberCoroutineScope()
+    val focusManager = LocalFocusManager.current
 
     Column (modifier = modifier){
         Row {
             Counter(viewModel.correctCount, viewModel.totalFlags)
             GameTimer(viewModel.timeState)
             GiveUpButton { viewModel.giveUp() }
-            ResetButton { viewModel.reset() }
+            ResetButton {
+                focusManager.clearFocus()
+                viewModel.reset()
+                coroutineScope.launch {
+                    lazyState.scrollToItem(0)
+                }
+            }
         }
         LazyColumn (
+            state = lazyState,
             modifier = Modifier
                 .background(Color(0xFFb882ff)) //todo: theme
                 .fillMaxWidth()
@@ -48,7 +63,21 @@ fun LongAnswerScreen(
                 FlagText(
                     flagState,
                     viewModel.timeState.timeUp,
-                    {viewModel.onCorrectAnswer()}
+                    {
+                        val currentIndex = viewModel.flagStates.indexOf(flagState)
+                        val scrollIndex = viewModel.onCorrectAnswer(currentIndex)
+                        if (scrollIndex != null) {
+                            coroutineScope.launch {
+                                // only animate on small scrolls
+                                if (abs(currentIndex - scrollIndex) <= 5) {
+                                    lazyState.animateScrollToItem(scrollIndex)
+                                }
+                                else {
+                                    lazyState.scrollToItem(scrollIndex)
+                                }
+                            }
+                        }
+                    }
                 )
             }
         }
