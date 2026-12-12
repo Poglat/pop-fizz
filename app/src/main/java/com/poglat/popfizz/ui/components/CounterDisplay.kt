@@ -4,8 +4,14 @@ package com.poglat.popfizz.ui.components
 
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.sp
 
 @Composable
-fun Counter(amount: Int, total: Int) {
-    Text("$amount / $total")
+fun Counter(
+    amount: Int,
+    total: Int,
+) {
+    Text(
+        " $amount / $total ",
+        fontSize = 20.sp)
 }

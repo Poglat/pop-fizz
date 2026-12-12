@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -26,8 +28,6 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.ui.components.Counter
 import com.poglat.popfizz.ui.components.FlagText
 import com.poglat.popfizz.ui.components.GameTimer
-import com.poglat.popfizz.ui.components.GiveUpButton
-import com.poglat.popfizz.ui.components.ResetButton
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 
@@ -42,19 +42,33 @@ fun LongAnswerScreen(
     var focusCode: String? by remember { mutableStateOf(viewModel.flagStates[0].countryId) }
 
     Column (modifier = modifier){
-        Row {
-            Counter(viewModel.correctCount, viewModel.totalFlags)
+        Row (
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 10.dp)
+            ,
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ){
             GameTimer(viewModel.timeState)
-            GiveUpButton { viewModel.giveUp() }
-            ResetButton {
-                focusCode = null // avoid case of top country not changing on shuffle
-                focusManager.clearFocus()
-                viewModel.reset()
-                coroutineScope.launch {
-                    lazyState.scrollToItem(0)
+            Counter(
+                viewModel.correctCount,
+                viewModel.totalFlags
+            )
+            OutlinedButton (
+                onClick = {viewModel.giveUp()}
+            ) {Text("Give Up") }
+
+            OutlinedButton (
+                onClick = {
+                    focusManager.clearFocus()
+                    viewModel.reset()
+                    coroutineScope.launch {
+                        lazyState.scrollToItem(0)
+                    }
+                    focusCode = viewModel.flagStates[0].countryId
                 }
-                focusCode = viewModel.flagStates[0].countryId
-            }
+            ) {Text("Try Again") }
         }
         LazyColumn (
             state = lazyState,
