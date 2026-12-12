@@ -30,7 +30,6 @@ class LongAnswerViewModel (
     val totalFlags = flagStates.size
     val correctCount by derivedStateOf{ flagStates.count { it.correct } }
     val victory by derivedStateOf { totalFlags == correctCount && correctCount != 0 }
-
     val timeState = GameTimerState(totalTime)
 
     companion object {
@@ -69,7 +68,9 @@ class LongAnswerViewModel (
         do {
             checkIndex++
             checkIndex %= totalFlags
-            if (!flagStates[checkIndex].correct) return checkIndex
+            if (!flagStates[checkIndex].correct) {
+                return checkIndex
+            }
         } while (checkIndex != flagIndex) // if somehow the checks fail or all are correct don't loop forever
         return null
     }

@@ -12,7 +12,11 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -35,6 +39,7 @@ fun LongAnswerScreen(
     val lazyState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()
     val focusManager = LocalFocusManager.current
+    var focusCode: String? by remember { mutableStateOf(null) }
 
     Column (modifier = modifier){
         Row {
@@ -42,11 +47,13 @@ fun LongAnswerScreen(
             GameTimer(viewModel.timeState)
             GiveUpButton { viewModel.giveUp() }
             ResetButton {
+                focusCode = null // avoid case of top country not changing on shuffle
                 focusManager.clearFocus()
                 viewModel.reset()
                 coroutineScope.launch {
                     lazyState.scrollToItem(0)
                 }
+                focusCode = viewModel.flagStates[0].countryId
             }
         }
         LazyColumn (
@@ -76,8 +83,10 @@ fun LongAnswerScreen(
                                     lazyState.scrollToItem(scrollIndex)
                                 }
                             }
+                            focusCode = viewModel.flagStates[scrollIndex].countryId
                         }
-                    }
+                    },
+                    flagState.countryId == focusCode
                 )
             }
         }

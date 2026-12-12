@@ -11,8 +11,12 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -26,11 +30,19 @@ fun FlagText(
     state: FlagTextState,
     timeUp: Boolean,
     onCorrect: () -> Unit,
+    shouldFocus: Boolean,
     modifier: Modifier = Modifier
 ) {
     var editable = false
     var displayText = state.formalName
     var backColor = Color.LightGray
+    val focusRequester = remember { FocusRequester() }
+
+    LaunchedEffect(shouldFocus) {
+        if (shouldFocus) {
+            focusRequester.requestFocus()
+        }
+    }
 
     if (state.correct) backColor = Color.Green
     else if (timeUp) backColor = Color.Red
@@ -62,7 +74,10 @@ fun FlagText(
             contentScale = ContentScale.Fit,
         )
         OutlinedTextField(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .focusRequester(focusRequester)
+            ,
             readOnly = !editable,
             value = displayText,
             colors = OutlinedTextFieldDefaults.colors(
@@ -84,6 +99,7 @@ private fun FlagTextPreview() {
             listOf("andorra")
         ),
         false,
-        {}
+        {},
+        false
     )
 }
