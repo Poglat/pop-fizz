@@ -31,6 +31,7 @@ fun FlagText(
     timeUp: Boolean,
     onCorrect: () -> Unit,
     shouldFocus: Boolean,
+    onFocus: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var editable = false
@@ -41,6 +42,7 @@ fun FlagText(
     LaunchedEffect(shouldFocus) {
         if (shouldFocus) {
             focusRequester.requestFocus()
+            onFocus()
         }
     }
 
@@ -100,6 +102,7 @@ private fun FlagTextPreview() {
         ),
         false,
         {},
-        false
+        false,
+        {}
     )
 }

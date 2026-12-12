@@ -39,7 +39,7 @@ fun LongAnswerScreen(
     val lazyState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()
     val focusManager = LocalFocusManager.current
-    var focusCode: String? by remember { mutableStateOf(null) }
+    var focusCode: String? by remember { mutableStateOf(viewModel.flagStates[0].countryId) }
 
     Column (modifier = modifier){
         Row {
@@ -86,7 +86,8 @@ fun LongAnswerScreen(
                             focusCode = viewModel.flagStates[scrollIndex].countryId
                         }
                     },
-                    flagState.countryId == focusCode
+                    flagState.countryId == focusCode,
+                    {focusCode = null}
                 )
             }
         }
