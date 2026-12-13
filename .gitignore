@@ -16,6 +16,7 @@ local.properties
 
 # Specific Folders
 /app/build
+/app/release
 /build
 /captures
 /scripts/out
