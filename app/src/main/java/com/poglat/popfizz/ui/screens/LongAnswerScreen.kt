@@ -24,7 +24,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.ui.components.Counter
 import com.poglat.popfizz.ui.components.FlagText
 import com.poglat.popfizz.ui.components.GameTimer
@@ -33,8 +32,8 @@ import kotlin.math.abs
 
 @Composable
 fun LongAnswerScreen(
-    modifier: Modifier = Modifier,
-    viewModel: LongAnswerViewModel = viewModel(factory = LongAnswerViewModel.Factory)
+    viewModel: LongAnswerViewModel,
+    modifier: Modifier = Modifier
 ) {
     val lazyState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()

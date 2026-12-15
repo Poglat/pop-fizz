@@ -24,10 +24,11 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.poglat.popfizz.data.GameOptions
 
 @Composable
 fun MainMenuScreen(
-    startLongAnswer: () -> Unit,
+    startLongAnswer: (GameOptions) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: MainMenuViewModel = viewModel()
 ) {
@@ -110,7 +111,13 @@ fun MainMenuScreen(
             }
         }
         Button(
-            onClick = { startLongAnswer() }
+            onClick = { startLongAnswer(
+                GameOptions(
+                    viewModel.seconds,
+                    viewModel.continents,
+                    viewModel.unStatus
+                )
+            ) }
         ) {
             Text(
                 "Start",

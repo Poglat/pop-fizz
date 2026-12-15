@@ -7,7 +7,6 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.toMutableStateList
 import androidx.lifecycle.ViewModel
-import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
@@ -19,9 +18,9 @@ import com.poglat.popfizz.ui.components.GameTimerState
 
 
 class LongAnswerViewModel (
+    gameOptions: GameOptions,
     flagRepository: FlagRepository
 ): ViewModel() {
-    val gameOptions = GameOptions() // todo: read from SavedStateHandle
     val flagStates = flagRepository.filter(gameOptions)
         .map{ FlagTextState(it) }.
         toMutableStateList()
@@ -33,10 +32,11 @@ class LongAnswerViewModel (
     val timeState = GameTimerState(totalTime)
 
     companion object {
-        val Factory: ViewModelProvider.Factory = viewModelFactory {
+        fun Factory(options: GameOptions) = viewModelFactory {
             initializer {
                 val flags = (this[APPLICATION_KEY] as PopFizzApplication).flagsRepository
                 LongAnswerViewModel(
+                    options,
                     flags
                 )
             }
