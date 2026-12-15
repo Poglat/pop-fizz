@@ -27,6 +27,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 
 @Composable
 fun MainMenuScreen(
+    startLongAnswer: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: MainMenuViewModel = viewModel()
 ) {
@@ -109,9 +110,7 @@ fun MainMenuScreen(
             }
         }
         Button(
-            onClick = {
-                // move to game screen
-            }
+            onClick = { startLongAnswer() }
         ) {
             Text(
                 "Start",
@@ -138,4 +137,4 @@ private fun OptionText(
 
 @Preview (showBackground = true)
 @Composable
-private fun MainMenuPreview() {MainMenuScreen()}
+private fun MainMenuPreview() {MainMenuScreen({})}

@@ -40,7 +40,7 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun Nav3(modifier: Modifier = Modifier) {
-    val backStack = remember { mutableStateListOf(1) }
+    val backStack = remember { mutableStateListOf(0) }
 
     NavDisplay(
         backStack = backStack,
@@ -48,7 +48,7 @@ fun Nav3(modifier: Modifier = Modifier) {
         entryProvider = { key ->
             when (key) {
                 0 -> NavEntry(key) {
-                    MainMenuScreen(modifier)
+                    MainMenuScreen({ backStack.add(1) }, modifier)
                 }
                 1 -> NavEntry(key) {
                     LongAnswerScreen(modifier)
