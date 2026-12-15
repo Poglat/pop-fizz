@@ -10,10 +10,15 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.navigation3.runtime.NavEntry
+import androidx.navigation3.ui.NavDisplay
 import com.poglat.popfizz.ui.screens.LongAnswerScreen
+import com.poglat.popfizz.ui.screens.MainMenuScreen
 import com.poglat.popfizz.ui.theme.PopFizzTheme
 
 class MainActivity : ComponentActivity() {
@@ -26,17 +31,32 @@ class MainActivity : ComponentActivity() {
                     .fillMaxSize()
                     .imePadding()
                 ) { innerPadding ->
-                    LongAnswerScreen(modifier = Modifier.padding(innerPadding))
+                    Nav3(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
     }
 }
 
-@Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
-    PopFizzTheme {
-        LongAnswerScreen()
-    }
+fun Nav3(modifier: Modifier = Modifier) {
+    val backStack = remember { mutableStateListOf(1) }
+
+    NavDisplay(
+        backStack = backStack,
+        onBack = { backStack.removeLastOrNull() },
+        entryProvider = { key ->
+            when (key) {
+                0 -> NavEntry(key) {
+                    MainMenuScreen(modifier)
+                }
+                1 -> NavEntry(key) {
+                    LongAnswerScreen(modifier)
+                }
+                else -> NavEntry(key) {
+                    Text("Unrecognised key: '$key'", modifier = modifier)
+                }
+            }
+        }
+    )
 }
