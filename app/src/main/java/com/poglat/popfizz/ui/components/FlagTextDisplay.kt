@@ -8,8 +8,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.TextField
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
@@ -20,10 +20,19 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
+import com.poglat.popfizz.ui.theme.LightCorrect
+import com.poglat.popfizz.ui.theme.LightCorrectText
+import com.poglat.popfizz.ui.theme.LightIncorrect
+import com.poglat.popfizz.ui.theme.LightIncorrectText
+import com.poglat.popfizz.ui.theme.LongAnswerContainer
+import com.poglat.popfizz.ui.theme.LongAnswerSecondary
 
 @Composable
 fun FlagText(
@@ -36,7 +45,9 @@ fun FlagText(
 ) {
     var editable = false
     var displayText = state.formalName
-    var backColor = Color.LightGray
+    var backColor = LongAnswerSecondary
+    var textColor = Color.White
+    var bold = true
     val focusRequester = remember { FocusRequester() }
 
     LaunchedEffect(shouldFocus) {
@@ -46,16 +57,25 @@ fun FlagText(
         }
     }
 
-    if (state.correct) backColor = Color.Green
-    else if (timeUp) backColor = Color.Red
+    // todo: add darkmode support
+    if (state.correct)
+    {
+        backColor = LightCorrect
+        textColor = LightCorrectText
+    }
+    else if (timeUp){
+        backColor = LightIncorrect
+        textColor = LightIncorrectText
+    }
     else {
         editable = true
         displayText = state.inputText
+        bold = false
     }
 
     Column( //todo: theme
         modifier = modifier
-            .background(Color(0xFF995ffc))
+            .background(LongAnswerContainer)
             .padding(10.dp)
             .fillMaxWidth()
         ,
@@ -65,7 +85,7 @@ fun FlagText(
         AsyncImage(
             modifier = Modifier
                 .height(200.dp)
-                .background(Color(0xff692fef))
+                .background(LongAnswerSecondary)
                 .padding(10.dp)
                 .fillMaxWidth()
             ,
@@ -75,7 +95,7 @@ fun FlagText(
             contentDescription = "flag with ISO 3166 Code ${state.countryId}",
             contentScale = ContentScale.Fit,
         )
-        OutlinedTextField(
+        TextField(
             modifier = Modifier
                 .fillMaxWidth()
                 .focusRequester(focusRequester)
@@ -84,8 +104,13 @@ fun FlagText(
             value = displayText,
             colors = OutlinedTextFieldDefaults.colors(
                 unfocusedContainerColor = backColor,
-                focusedContainerColor = backColor
+                focusedContainerColor = backColor,
+                unfocusedTextColor = textColor,
+                focusedTextColor = textColor
             ),
+            textStyle = TextStyle(
+                fontWeight = if(bold) FontWeight.Bold else FontWeight.Normal,
+                fontSize = 20.sp),
             onValueChange = { if (state.updateInput(it)) onCorrect() }
         )
     }
@@ -100,7 +125,7 @@ private fun FlagTextPreview() {
             "Andorra",
             listOf("andorra")
         ),
-        false,
+        true,
         {},
         false,
         {}
