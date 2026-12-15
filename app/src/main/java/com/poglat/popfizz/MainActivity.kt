@@ -54,13 +54,23 @@ fun Nav3(modifier: Modifier = Modifier) {
         entryProvider = { key ->
             when (key) {
                 is Home -> NavEntry(key) {
-                    MainMenuScreen({ options: GameOptions -> backStack.add(LongAnswer(options)) }, modifier)
+                    MainMenuScreen(
+                        {
+                            options: GameOptions ->
+                            backStack.add(LongAnswer(options))
+                        },
+                        modifier
+                    )
                 }
                 is LongAnswer -> NavEntry(key) {
                     val viewModel: LongAnswerViewModel = viewModel(
                         factory = LongAnswerViewModel.Factory(key.options)
                     )
-                    LongAnswerScreen(viewModel, modifier)
+                    LongAnswerScreen(
+                        viewModel,
+                        { backStack.removeLastOrNull() },
+                        modifier
+                    )
                 }
                 else -> NavEntry(key) {
                     Text("Unrecognised key: '$key'", modifier = modifier)

@@ -33,6 +33,7 @@ import kotlin.math.abs
 @Composable
 fun LongAnswerScreen(
     viewModel: LongAnswerViewModel,
+    returnMenu: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val lazyState = rememberLazyListState()
@@ -54,9 +55,16 @@ fun LongAnswerScreen(
                 viewModel.correctCount,
                 viewModel.totalFlags
             )
-            OutlinedButton (
-                onClick = {viewModel.giveUp()}
-            ) {Text("Give Up") }
+            if (viewModel.timeState.timeUp) {
+                OutlinedButton(
+                    onClick = {returnMenu()}
+                ) {Text("Menu") }
+            }
+            else {
+                OutlinedButton(
+                    onClick = { viewModel.giveUp() }
+                ) { Text("Give Up") }
+            }
 
             OutlinedButton (
                 onClick = {
