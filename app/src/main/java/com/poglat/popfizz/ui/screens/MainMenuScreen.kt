@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -50,39 +51,50 @@ fun MainMenuScreen(
             "Pop Fizz!",
             style = MaterialTheme.typography.displayLarge
         )
-        var expanded by remember { mutableStateOf(false) }
-        Column(
+        Row(
             modifier = Modifier
                 .fillMaxWidth(),
         ) {
-            OptionText("Time Control")
-            Button(
-                { expanded = !expanded },
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text("${timeControls[viewModel.timeControlIndex].name}  \\/")
-                DropdownMenu(
-                    expanded = expanded,
-                    onDismissRequest = { expanded = false },
-                    modifier = Modifier
-                        .fillMaxWidth()
+            Column {
+                var expanded by remember { mutableStateOf(false) }
+                OptionText("Time Control")
+                Button(
+                    { expanded = !expanded },
                 ) {
-                    timeControls.forEachIndexed { i, (name, seconds) ->
-                        DropdownMenuItem(
-                            text = {
-                                Text(
-                                    if (seconds > 0) "$name: %02d:%02d"
-                                        .format(seconds / 60, seconds % 60)
-                                    else name
-                                )
-                            },
-                            onClick = {
-                                viewModel.timeControlIndex = i
-                                expanded = false
-                            }
-                        )
+                    Text("${timeControls[viewModel.timeControlIndex].name}  \\/")
+                    DropdownMenu(
+                        expanded = expanded,
+                        onDismissRequest = { expanded = false },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                    ) {
+                        timeControls.forEachIndexed { i, (name, seconds) ->
+                            DropdownMenuItem(
+                                text = {
+                                    Text(
+                                        if (seconds > 0) "$name: %02d:%02d"
+                                            .format(seconds / 60, seconds % 60)
+                                        else name
+                                    )
+                                },
+                                onClick = {
+                                    viewModel.timeControlIndex = i
+                                    expanded = false
+                                }
+                            )
+                        }
                     }
                 }
+            }
+            Column {
+                OptionText("UN Membership")
+                Button(
+                    {viewModel.unStatus = !viewModel.unStatus }
+                ) {Text(
+                    if(viewModel.unStatus) "Only UN Members"
+                    else "All Countries"
+                )}
+
             }
         }
         Button(
@@ -110,7 +122,6 @@ private fun OptionText(
         text,
         modifier = modifier
             .background(Color(0xFFFFFFFF))
-            .fillMaxWidth()
         ,
         textAlign = TextAlign.Center,
         style = MaterialTheme.typography.headlineSmallEmphasized
