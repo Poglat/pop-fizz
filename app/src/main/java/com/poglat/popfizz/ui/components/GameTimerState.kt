@@ -11,7 +11,7 @@ import java.util.TimerTask
 import kotlin.concurrent.timer
 
 class GameTimerState(val targetTime: Int) {
-    var runningTime by mutableIntStateOf(0)
+    var runningTime by mutableIntStateOf(targetTime)
         private set
     var timeUp by mutableStateOf(false)
         private set
@@ -24,11 +24,10 @@ class GameTimerState(val targetTime: Int) {
 
     fun start() {
         if (ticker != null) { stop() }
-
         ticker = run {
             val action: TimerTask.() -> Unit =
-                if (targetTime >= 0) {
-                    { if (++runningTime == targetTime) stop() }
+                if (targetTime > 0) {
+                    { if (--runningTime == 0) stop() }
                 }
                 else {
                     { runningTime++ }

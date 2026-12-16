@@ -102,7 +102,7 @@ fun MainMenuScreen(
                     DropdownMenuItem(
                         text = { Text("Unlimited") },
                         onClick = {
-                            viewModel.seconds = -1
+                            viewModel.seconds = 0
                             timeControl = "Unlimited"
                             expanded = false
                         }

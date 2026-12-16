@@ -10,9 +10,8 @@ import androidx.compose.ui.unit.sp
 fun GameTimer(
     state: GameTimerState,
 ) {
-    val timeLeft = state.targetTime - state.runningTime
     Text(
-        "[ %02d:%02d ]".format(timeLeft / 60, timeLeft % 60),
+        "[ %02d:%02d ]".format(state.runningTime / 60, state.runningTime % 60),
         fontSize = 20.sp
     )
 }
