@@ -25,6 +25,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.data.GameOptions
+import com.poglat.popfizz.data.timeControls
 
 @Composable
 fun MainMenuScreen(
@@ -50,7 +51,6 @@ fun MainMenuScreen(
             style = MaterialTheme.typography.displayLarge
         )
         var expanded by remember { mutableStateOf(false) }
-        var timeControl by remember { mutableStateOf("Classical") } // todo: give authority on time to ViewModel
         Column(
             modifier = Modifier
                 .fillMaxWidth(),
@@ -60,60 +60,35 @@ fun MainMenuScreen(
                 { expanded = !expanded },
                 modifier = Modifier.fillMaxWidth()
             ) {
-                Text("$timeControl  \\/")
+                Text("${timeControls[viewModel.timeControlIndex].name}  \\/")
                 DropdownMenu(
                     expanded = expanded,
                     onDismissRequest = { expanded = false },
                     modifier = Modifier
                         .fillMaxWidth()
                 ) {
-                    DropdownMenuItem(
-                        text = { Text("Classical: 20 Minutes") },
-                        onClick = {
-                            viewModel.seconds = 1200
-                            timeControl = "Classical"
-                            expanded = false
-                        }
-                    )
-                    DropdownMenuItem(
-                        text = { Text("Rapid: 10 Minutes") },
-                        onClick = {
-                            viewModel.seconds = 600
-                            timeControl = "Rapid"
-                            expanded = false
-                        }
-                    )
-                    DropdownMenuItem(
-                        text = { Text("Blitz : 5 Minutes") },
-                        onClick = {
-                            viewModel.seconds = 300
-                            timeControl = "Blitz"
-                            expanded = false
-                        }
-                    )
-                    DropdownMenuItem(
-                        text = { Text("Bullet: 1 Minute") },
-                        onClick = {
-                            viewModel.seconds = 60
-                            timeControl = "Bullet"
-                            expanded = false
-                        }
-                    )
-                    DropdownMenuItem(
-                        text = { Text("Unlimited") },
-                        onClick = {
-                            viewModel.seconds = 0
-                            timeControl = "Unlimited"
-                            expanded = false
-                        }
-                    )
+                    timeControls.forEachIndexed { i, (name, seconds) ->
+                        DropdownMenuItem(
+                            text = {
+                                Text(
+                                    if (seconds > 0) "$name: %02d:%02d"
+                                        .format(seconds / 60, seconds % 60)
+                                    else name
+                                )
+                            },
+                            onClick = {
+                                viewModel.timeControlIndex = i
+                                expanded = false
+                            }
+                        )
+                    }
                 }
             }
         }
         Button(
             onClick = { startLongAnswer(
                 GameOptions(
-                    viewModel.seconds,
+                    timeControls[viewModel.timeControlIndex].seconds,
                     viewModel.continents,
                     viewModel.unStatus
                 )
