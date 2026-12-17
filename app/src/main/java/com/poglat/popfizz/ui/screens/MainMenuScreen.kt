@@ -30,6 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.poglat.popfizz.data.GameOptions
 import com.poglat.popfizz.data.timeControls
+import com.poglat.popfizz.utils.getContinent
 
 @Composable
 fun MainMenuScreen(
@@ -82,6 +83,7 @@ fun MainMenuScreen(
                 horizontalArrangement = Arrangement.SpaceAround
             ) {
                 var timeExpanded by remember { mutableStateOf(false) }
+                var contExpanded by remember { mutableStateOf(false)}
                 Button(
                     { timeExpanded = !timeExpanded },
                     colors = ButtonDefaults.buttonColors(
@@ -114,12 +116,43 @@ fun MainMenuScreen(
                     }
                 }
                 Button(
-                    onClick = {},
+                    onClick = { contExpanded = ! contExpanded },
                     colors = ButtonDefaults.buttonColors(
                         containerColor = Color.Yellow
                     )
                 ) {
-                    OptionText("Global")
+                    OptionText(viewModel.continents.getContinent())
+                    DropdownMenu(
+                        expanded = contExpanded,
+                        onDismissRequest = { contExpanded = false }
+                    ) {
+                        DropdownMenuItem(
+                            text = {Text("Set All")},
+                            onClick = {
+                                if (viewModel.continents < 252.toUByte()) {
+                                    viewModel.continents = (-1).toUByte()
+                                }
+                                else viewModel.continents = 0.toUByte()
+                            }
+
+                        )
+                        listOf("Africa",
+                            "Asia",
+                            "Europe",
+                            "North America",
+                            "Oceania",
+                            "South America").forEachIndexed { index, string ->
+                                val mask = (1 shl (index + 2)).toUByte()
+                                val active = (viewModel.continents and mask) != 0.toUByte()
+
+                            DropdownMenuItem(
+                                text = {
+                                    Text((if(active) "x " else "") + string)
+                                },
+                                onClick = {viewModel.continents = viewModel.continents xor mask}
+                            )
+                        }
+                    }
                 }
                 Button(
                     { viewModel.unStatus = !viewModel.unStatus },
