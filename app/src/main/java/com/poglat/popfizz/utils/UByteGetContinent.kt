@@ -14,6 +14,8 @@ fun UByte.getContinent(): String {
         40 -> "The Americas"
         63 -> "The World"
 
+        0 -> "None Selected"
+
         else -> "Custom"
     }
 }
