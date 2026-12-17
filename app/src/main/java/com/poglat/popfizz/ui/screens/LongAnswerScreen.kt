@@ -77,7 +77,7 @@ fun LongAnswerScreen(
                 }
             ) {Text("Try Again") }
         }
-        LazyColumn (
+        LazyColumn ( // todo: lazy grid for larger screens
             state = lazyState,
             modifier = Modifier
                 .background(Color(0xFFb882ff)) //todo: theme

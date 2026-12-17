@@ -10,7 +10,7 @@ Pop Fizz will allow you to test your knowledge in numerous different challenges,
 
 ## Status 
 
-Pop Fizz is in very early development, and is not currently functional
+Pop Fizz is in early development, and is not yet fully functional
 
 ## Roadmap
 
