@@ -183,7 +183,8 @@ fun MainMenuScreen(
             )
         ) {
             Text(
-                "Start",
+                if (viewModel.continents > 3.toUByte()) { "Start" }
+                else "Select Continents",
                 color = Color.Black,
                 fontWeight = FontWeight.Bold,
                 style = MaterialTheme.typography.headlineLarge,
