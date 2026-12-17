@@ -168,13 +168,16 @@ fun MainMenuScreen(
             }
         }
         Button(
-            onClick = { startLongAnswer(
-                GameOptions(
-                    timeControls[viewModel.timeControlIndex].seconds,
-                    viewModel.continents,
-                    viewModel.unStatus
-                )
-            ) },
+            onClick = {
+                if (viewModel.continents > 3.toUByte()) {
+                    startLongAnswer(
+                        GameOptions(
+                            timeControls[viewModel.timeControlIndex].seconds,
+                            viewModel.continents,
+                            viewModel.unStatus
+                        )
+                    )
+                }},
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color.Green
             )
