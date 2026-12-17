@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 <div align="center">
-    <img src="svgs/icon.svg" width="100">
+    <img src="svgs/icon.svg" width="100" alt="Pop Fizz logo">
     <h1>Pop Fizz</h1>
 </div>
 
