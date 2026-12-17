@@ -4,7 +4,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -59,7 +58,7 @@ fun MainMenuScreen(
         )
         Column (
             modifier = Modifier
-                .padding(horizontal = 30.dp)
+                .padding(horizontal = 50.dp)
             ,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
@@ -74,13 +73,14 @@ fun MainMenuScreen(
                 style = MaterialTheme.typography.headlineMediumEmphasized,
                 color = Color.White
                 )
-            FlowRow(
+            Column(
                 modifier = Modifier
                     .fillMaxWidth()
                     .background(Color(0xFFFFAA00))
-                    .padding(10.dp)
+                    .padding(6.dp)
                 ,
-                horizontalArrangement = Arrangement.SpaceAround
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(7.dp)
             ) {
                 var timeExpanded by remember { mutableStateOf(false) }
                 var contExpanded by remember { mutableStateOf(false)}
