@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
@@ -21,6 +22,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -38,35 +41,60 @@ fun MainMenuScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFFFFA0FF))
+            .background(Color(0xFFFF5FC4))
     )
     Column(
         modifier = modifier
-            .padding(horizontal = 50.dp)
+            .padding(horizontal = 20.dp)
         ,
-        verticalArrangement = Arrangement.spacedBy(25.dp),
+        verticalArrangement = Arrangement.spacedBy(35.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
             "Pop Fizz!",
-            style = MaterialTheme.typography.displayLarge
+            color = Color.White,
+            style = MaterialTheme.typography.displayLargeEmphasized,
+            fontWeight = FontWeight.Black,
+            fontStyle = FontStyle.Italic
         )
-        Row(
+        Column (
             modifier = Modifier
-                .fillMaxWidth(),
+                .background(Color(0xFFFFAA00))
+            ,
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Column {
-                var expanded by remember { mutableStateOf(false) }
-                OptionText("Time Control")
+            Text(
+                "GAME SETTINGS",
+                modifier = Modifier
+                    .background(Color.Black)
+                    .fillMaxWidth()
+                ,
+                textAlign = TextAlign.Center,
+                fontWeight = FontWeight.Bold,
+                style = MaterialTheme.typography.headlineMediumEmphasized,
+                color = Color.White
+                )
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(5.dp)
+                ,
+                horizontalArrangement = Arrangement.SpaceAround,
+            ) {
+                var timeExpanded by remember { mutableStateOf(false) }
                 Button(
-                    { expanded = !expanded },
+                    { timeExpanded = !timeExpanded },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color.Yellow
+                    )
                 ) {
-                    Text("${timeControls[viewModel.timeControlIndex].name}  \\/")
+                    val seconds = timeControls[viewModel.timeControlIndex].seconds
+                    OptionText(
+                        "%02d:%02d".format(seconds / 60, seconds % 60),
+                    )
                     DropdownMenu(
-                        expanded = expanded,
-                        onDismissRequest = { expanded = false },
-                        modifier = Modifier
-                            .fillMaxWidth()
+                        expanded = timeExpanded,
+                        onDismissRequest = { timeExpanded = false },
                     ) {
                         timeControls.forEachIndexed { i, (name, seconds) ->
                             DropdownMenuItem(
@@ -79,22 +107,23 @@ fun MainMenuScreen(
                                 },
                                 onClick = {
                                     viewModel.timeControlIndex = i
-                                    expanded = false
+                                    timeExpanded = false
                                 }
                             )
                         }
                     }
                 }
-            }
-            Column {
-                OptionText("UN Membership")
                 Button(
-                    {viewModel.unStatus = !viewModel.unStatus }
-                ) {Text(
-                    if(viewModel.unStatus) "Only UN Members"
-                    else "All Countries"
-                )}
-
+                    { viewModel.unStatus = !viewModel.unStatus },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color.Yellow
+                    )
+                ) {
+                    OptionText(
+                        if (viewModel.unStatus) "UN Members"
+                        else "All Countries"
+                    )
+                }
             }
         }
         Button(
@@ -104,11 +133,16 @@ fun MainMenuScreen(
                     viewModel.continents,
                     viewModel.unStatus
                 )
-            ) }
+            ) },
+            colors = ButtonDefaults.buttonColors(
+                containerColor = Color.Green
+            )
         ) {
             Text(
                 "Start",
-                style = MaterialTheme.typography.labelLarge
+                color = Color.Black,
+                fontWeight = FontWeight.Bold,
+                style = MaterialTheme.typography.headlineLarge,
             )
         }
     }
@@ -116,15 +150,12 @@ fun MainMenuScreen(
 @Composable
 private fun OptionText(
     text: String,
-    modifier: Modifier = Modifier
+    //modifier: Modifier = Modifier
 ) {
-    Text(
-        text,
-        modifier = modifier
-            .background(Color(0xFFFFFFFF))
-        ,
-        textAlign = TextAlign.Center,
-        style = MaterialTheme.typography.headlineSmallEmphasized
+    Text( text,
+    color = Color.Black,
+    fontWeight = FontWeight.Black,
+    style = MaterialTheme.typography.titleLarge
     )
 }
 
