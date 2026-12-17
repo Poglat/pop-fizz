@@ -8,6 +8,6 @@ import androidx.lifecycle.ViewModel
 
 class MainMenuViewModel: ViewModel() {
     var timeControlIndex by mutableIntStateOf(0)
-    var continents by mutableIntStateOf(-1)
+    var continents by mutableStateOf((-1).toUByte())
     var unStatus by mutableStateOf(true)
 }

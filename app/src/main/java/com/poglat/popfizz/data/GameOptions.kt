@@ -4,7 +4,7 @@ package com.poglat.popfizz.data
 
 class GameOptions (
     val timeSeconds: Int = timeControls[0].seconds,
-    val validContinents: Int = -1, //
+    val validContinents: UByte = (-1).toUByte(),
     val forceUn: Boolean = true
 )
 

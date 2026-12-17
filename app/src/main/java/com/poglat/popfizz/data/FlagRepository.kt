@@ -12,7 +12,7 @@ class FlagRepository (context: Context) {
 
         for (data in flags) {
             if(
-                (((gameOptions.validContinents shr data.continent) and 1) != 0) &&
+                (((gameOptions.validContinents.toInt() shr (data.continent + 2)) and 1) != 0) &&
                 (data.unMembership || ! gameOptions.forceUn)
                 )
             { filteredList += data }
