@@ -10,11 +10,11 @@ Pop Fizz will allow you to test your knowledge in numerous different challenges,
 
 ## Status 
 
-Pop Fizz is in early development, and is not yet fully functional
+Basic functionality has been implemented and largely reflects the final version. There is still much to be done in regards to style, and internal hygiene. 
 
 ## Roadmap
 
-- [ ] Long Answer
+- [x] Long Answer
     - Type the name of a country after seeing it's flag
     - Filter by continent, and UN recognition
     - Play on different timers, Classical, Rapid, Blitz, Bullet, and Unlimited
