@@ -4,7 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -45,7 +45,6 @@ fun MainMenuScreen(
     )
     Column(
         modifier = modifier
-            .padding(horizontal = 20.dp)
         ,
         verticalArrangement = Arrangement.spacedBy(35.dp),
         horizontalAlignment = Alignment.CenterHorizontally
@@ -59,7 +58,7 @@ fun MainMenuScreen(
         )
         Column (
             modifier = Modifier
-                .background(Color(0xFFFFAA00))
+                .padding(horizontal = 30.dp)
             ,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
@@ -74,12 +73,13 @@ fun MainMenuScreen(
                 style = MaterialTheme.typography.headlineMediumEmphasized,
                 color = Color.White
                 )
-            Row(
+            FlowRow(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(5.dp)
+                    .background(Color(0xFFFFAA00))
+                    .padding(10.dp)
                 ,
-                horizontalArrangement = Arrangement.SpaceAround,
+                horizontalArrangement = Arrangement.SpaceAround
             ) {
                 var timeExpanded by remember { mutableStateOf(false) }
                 Button(
@@ -112,6 +112,14 @@ fun MainMenuScreen(
                             )
                         }
                     }
+                }
+                Button(
+                    onClick = {},
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color.Yellow
+                    )
+                ) {
+                    OptionText("Global")
                 }
                 Button(
                     { viewModel.unStatus = !viewModel.unStatus },
@@ -153,9 +161,10 @@ private fun OptionText(
     //modifier: Modifier = Modifier
 ) {
     Text( text,
-    color = Color.Black,
-    fontWeight = FontWeight.Black,
-    style = MaterialTheme.typography.titleLarge
+        color = Color.Black,
+        fontWeight = FontWeight.Black,
+        textAlign = TextAlign.Center,
+        style = MaterialTheme.typography.titleLarge
     )
 }
 
