@@ -25,16 +25,15 @@ BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fi
 QUERYOUT = './out/1-RawQuery.txt'
 
 QUERY = '''
-SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag
+SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
 WHERE {
   # Qualification
   ?state p:P297 ?codeRow .
   ?state wdt:P41 ?flag.
-  #?flag 
-  
-  # Data Points
-  ?codeRow ps:P297 ?isoCode .
   ?state wdt:P30 ?continent .
+ 
+  # Data Points
+  OPTIONAL { ?codeRow ps:P297 ?isoCode . }
   
   BIND ( EXISTS { # UN STATUS
     ?state  p:P463  ?member .          
@@ -43,16 +42,13 @@ WHERE {
     MINUS { ?member pq:P582 ?x . } # Membership that ended
   } as ?unMember )
   
-  # Filters
-  FILTER ( 
-    ?state != wd:Q35 &&      # Denmark vs Kingdom of Denmark DK duplicate
-    ?state != wd:Q40362 &&   # SADR vs West Sahara EH duplicate
-    ?state != wd:Q55 &&      # Netherlands vs Kingdom of Netherlands NL duplicate
-    ?state != wd:Q192184 &&  # St. Helena, Asc, Tristan vs UK duplicate flag
-    ?state != wd:Q16645      # US Minor Outlying Islands vs US duplicate flag
-  )
-  MINUS { ?codeRow pq:P582 [] .}  # Code no longer in use
-  MINUS { ?state p:P576 [] . }    # Dissolved, abolished or demolished
+  BIND ( NOT EXISTS { # Code NOT in use
+    ?codeRow pq:P582 [] .
+  } as ?codeInUse )
+  
+  BIND ( NOT EXISTS { # Dissolved, abolished or demolished
+    ?state p:P576 [] . 
+  } as ?extant )
   
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }
