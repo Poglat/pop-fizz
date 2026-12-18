@@ -18,6 +18,47 @@
 #           WARNING: MADE VERY POORLY!! URGENTLY NEEDS A REWRITE !!!           #
 ################################################################################
 
+# notepad 
+# /////////////////
+# Tasks:
+# Download returned general SPARQL query
+# Filter using python and handcrafted rules (keep islam rep af, drop yuog)
+# Check for repetition
+#   if so: blow up the moon
+#     * blow up nicely with staged execution
+# Download SVGs from commons
+# Check for repetition
+#   if so: you know the drill
+#     (hash, raster hash?)
+# Add ValidNames
+
+# **************************
+# * Pop Fizz Flag Bot vX.X *
+# **************************
+# Select Action:
+#
+# [0] Do All
+# [1] Exit
+#
+# [2] SPARQL Query
+# [3] Filter Query
+# [4] Download SVGs
+# [5] Add valid names 
+
+VERSION = '0.0'
+def main():
+  name = f'* Pop Fizz Flag Bot v{VERSION} *'
+  print('*' * len(name), name, '*' * len(name), sep='\n')
+  print('Select Action:\n')
+
+  print('no actions! D:')
+
+
+if __name__ == '__main__':
+  main()
+
+# temp solution:
+"""
 import datetime
 import enum
 import json
@@ -409,3 +450,4 @@ example usage: python3 {sys.argv[0]} load
       exit()
 
   main()
+  """
