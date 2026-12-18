@@ -48,10 +48,22 @@
 VERSION = '0.0'
 def main():
   name = f'* Pop Fizz Flag Bot v{VERSION} *'
-  print('*' * len(name), name, '*' * len(name), sep='\n')
-  print('Select Action:\n')
+  print('*' * len(name), name, '*' * len(name), sep='\n', end='')
 
-  print('no actions! D:')
+  while True:
+    print('\nSelect Action','[1] Exit','', sep='\n')
+    action = input().strip()
+
+    if not action.isnumeric():
+      print('Provide a numbered action')
+      continue
+
+    action = int(action)
+    match action:
+      case 1:
+        exit()
+      case __:
+        print('Invalid action')
 
 
 if __name__ == '__main__':
