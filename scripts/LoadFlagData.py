@@ -17,77 +17,12 @@
 ################################################################################
 #           WARNING: MADE VERY POORLY!! URGENTLY NEEDS A REWRITE !!!           #
 ################################################################################
+import os
+import urllib.parse, urllib.request
 
-# notepad 
-# /////////////////
-# Tasks:
-# Download returned general SPARQL query
-# Filter using python and handcrafted rules (keep islam rep af, drop yuog)
-# Check for repetition
-#   if so: blow up the moon
-#     * blow up nicely with staged execution
-# Download SVGs from commons
-# Check for repetition
-#   if so: you know the drill
-#     (hash, raster hash?)
-# Add ValidNames
+BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fizz) py-urllib'}
 
-# **************************
-# * Pop Fizz Flag Bot vX.X *
-# **************************
-# Select Action:
-#
-# [0] Do All
-# [1] Exit
-#
-# [2] SPARQL Query
-# [3] Filter Query
-# [4] Download SVGs
-# [5] Add valid names 
-
-VERSION = '0.0'
-def main():
-  name = f'* Pop Fizz Flag Bot v{VERSION} *'
-  print('*' * len(name), name, '*' * len(name), sep='\n', end='')
-
-  while True:
-    print('\nSelect Action','[1] Exit','', sep='\n')
-    action = input().strip()
-
-    if not action.isnumeric():
-      print('Provide a numbered action')
-      continue
-
-    action = int(action)
-    match action:
-      case 1:
-        exit()
-      case __:
-        print('Invalid action')
-
-
-if __name__ == '__main__':
-  main()
-
-# temp solution:
-"""
-import datetime
-import enum
-import json
-import sys
-import time
-import urllib.request, urllib.parse
-
-DATAPATH = 'out/RawData.txt'
-JSONPATH = 'out/flag.json'
-
-# Maintain order within the query, names can vary
-class varIndex(enum.Enum):
-  CODE = 0
-  NAME = 1
-  UN = 2
-  CONTINENT = 3
-  FLAG = 4
+QUERYOUT = './out/1-RawQuery.txt'
 
 QUERY = '''
 SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag
@@ -123,6 +58,97 @@ WHERE {
 }
 ORDER BY ?isoCode
 '''
+
+# notepad 
+# /////////////////
+# Tasks:
+# Download returned general SPARQL query
+# Filter using python and handcrafted rules (keep islam rep af, drop yuog)
+# Check for repetition
+#   if so: blow up the moon
+#     * blow up nicely with staged execution
+# Download SVGs from commons
+# Check for repetition
+#   if so: you know the drill
+#     (hash, raster hash?)
+# Add ValidNames
+
+# **************************
+# * Pop Fizz Flag Bot vX.X *
+# **************************
+# Select Action:
+#
+# [0] Do All
+# [1] Exit
+#
+# [2] SPARQL Query
+# [3] Filter Query
+# [4] Download SVGs
+# [5] Add valid names 
+
+VERSION = '0.0'
+def main():
+  if not os.path.isdir('./out'):
+    os.makedirs('out')
+
+  name = f'* Pop Fizz Flag Bot v{VERSION} *'
+  print('*' * len(name), name, '*' * len(name), sep='\n', end='')
+
+  while True:
+    print(
+      '\nSelect Action',
+        '[1] Exit',
+        '',
+        '[2] SPARQL Query', 
+        sep='\n'
+    )
+    action = input().strip()
+
+    if not action.isnumeric():
+      print('Provide a numbered action')
+      continue
+
+    action = int(action)
+    match action:
+      case 1:
+        exit()
+      case 2:
+        writeSPARQL()
+      case __:
+        print('Invalid action')
+
+
+def writeSPARQL():
+  url = f'https://query-next.wikidata.org/sparql?query={urllib.parse.quote(QUERY)}'
+
+  req = urllib.request.Request(
+    url, headers=BOTHEADER
+  )
+  f = urllib.request.urlopen(req)
+  dataString = (f.read().decode('UTF-8'))
+
+  with open(QUERYOUT, 'w') as f:
+    f.write(dataString)
+
+
+if __name__ == '__main__':
+  main()
+
+# temp solution:
+"""
+import datetime
+import enum
+import json
+import time
+import urllib.request, urllib.parse
+
+# Maintain order within the query, names can vary
+class varIndex(enum.Enum):
+  CODE = 0
+  NAME = 1
+  UN = 2
+  CONTINENT = 3
+  FLAG = 4
 
 CONTINENTVALUE = {
   'Africa': 0,
