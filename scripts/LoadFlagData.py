@@ -185,6 +185,20 @@ def filterQuery():
 
     filteredData.append(newFlag)
 
+  duplicateTest = {}
+
+  for n in filteredData:
+    if n['countryCode'] in duplicateTest:
+      if duplicateTest[n['countryCode']] == n: # ??
+        continue
+      else:
+        print('Duplicate code found!')
+        print(f'\'{duplicateTest[n['countryCode']]}\', \'{n}\'')
+        print('Please fix filters and try again by selecting [2]')
+        exit()
+    else:
+      duplicateTest[n['countryCode']] = n
+
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
 
