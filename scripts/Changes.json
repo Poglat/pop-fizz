@@ -14,9 +14,24 @@
   ],
   "change": [
     {
+        "item": "Q43",
+        "continent": "Asia",
+        "reason": "UN states Western Asia. Majority population and land within Asia"
+    },
+    {
         "item": "Q159",
         "continent": "Europe",
-        "reason": "Culturally treated as European not Asian, majority of population lives in Europe not Asia. However majority of landmass is in Asia, so it is disputable. May change continents to work on a byte system to allow multiple continents"
+        "reason": "UN states Eastern Europe. Culturally treated as European not Asian, majority of population lives in Europe not Asia. However majority of landmass is in Asia, so it is disputable. May change continents to work on a byte system to allow multiple continents"
+    },
+    {
+        "item": "Q232",
+        "continent": "Asia",
+        "reason": "UN states Central Asia. Majority population and land within Asia"
+    },
+    {
+        "item": "Q129003",
+        "continent": "Antarctica",
+        "reason": "Keeps Antarcic territorial claims together. Vast majority of land in Adelie"
     }
   ]
 } 
