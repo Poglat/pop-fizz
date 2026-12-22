@@ -28,7 +28,7 @@ QUERYOUT = './out/2-RawQuery.json'
 FILTEROUT = './out/3-FilteredQuery.json'
 
 QUERY = '''
-SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
+SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
 WHERE {
   # Qualification
   ?state p:P297 ?codeRow .
