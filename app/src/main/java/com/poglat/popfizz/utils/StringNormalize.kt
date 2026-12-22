@@ -4,6 +4,13 @@ package com.poglat.popfizz.utils
 
 val whitespace = Regex("\\s+")
 
+/**
+ * Returns a normalized string for validation.
+ * Removes unnecessary whitespace, sets to lowercase, punctuation
+ * TODO: Diacritics, more Punc
+ *
+ * @return Normalized string
+ */
 fun String.normalize(): String {
     return this.lowercase()
         .replace("-", " ")

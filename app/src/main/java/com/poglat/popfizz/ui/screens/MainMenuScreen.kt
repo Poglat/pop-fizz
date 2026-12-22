@@ -31,6 +31,12 @@ import com.poglat.popfizz.data.GameOptions
 import com.poglat.popfizz.data.timeControls
 import com.poglat.popfizz.utils.getContinent
 
+/**
+ * Main menu displayed on open
+ *
+ * @param startLongAnswer Function called to open the LongAnswer mode
+ * @param viewModel Class responsible for managing persistent data
+ */
 @Composable
 fun MainMenuScreen(
     startLongAnswer: (GameOptions) -> Unit,
@@ -192,10 +198,15 @@ fun MainMenuScreen(
         }
     }
 }
+
+/**
+ * Label for changing options in the menu
+ *
+ * @param text The text to be shown
+ */
 @Composable
 private fun OptionText(
-    text: String,
-    //modifier: Modifier = Modifier
+    text: String
 ) {
     Text( text,
         color = Color.Black,

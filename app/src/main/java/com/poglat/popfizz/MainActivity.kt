@@ -25,6 +25,10 @@ import com.poglat.popfizz.ui.screens.LongAnswerViewModel
 import com.poglat.popfizz.ui.screens.MainMenuScreen
 import com.poglat.popfizz.ui.theme.PopFizzTheme
 
+/**
+ * Root behavior called on launch.
+ * Loads Nav3 to deal with screen management
+ */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -42,9 +46,20 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+/**
+ * Object to act as key for MainMenuScreen
+ */
 data object Home
+
+/**
+ * Object to act as key for LongAnswer.
+ * Holds GameOptions to be passed into the ViewModel
+ */
 data class LongAnswer (val options: GameOptions)
 
+/**
+ * Navigation manager for each screen
+ */
 @Composable
 fun Nav3(modifier: Modifier = Modifier) {
     val backStack = remember { mutableStateListOf<Any>(Home) }

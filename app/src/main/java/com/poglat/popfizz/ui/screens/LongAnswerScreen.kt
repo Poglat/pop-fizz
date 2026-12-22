@@ -30,6 +30,13 @@ import com.poglat.popfizz.ui.components.GameTimer
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 
+/**
+ * The Long Answer game mode.
+ * Displays a list of flags and input boxes to be filled with their country's name
+ *
+ * @param viewModel Class responsible for managing persistent data
+ * @param returnMenu Function called to return to the main menu
+ */
 @Composable
 fun LongAnswerScreen(
     viewModel: LongAnswerViewModel,

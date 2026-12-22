@@ -34,6 +34,15 @@ import com.poglat.popfizz.ui.theme.LightIncorrectText
 import com.poglat.popfizz.ui.theme.LongAnswerContainer
 import com.poglat.popfizz.ui.theme.LongAnswerSecondary
 
+/**
+ * Gives a flag and an input box to fill with the corresponding country name
+ *
+ * @param state Class responsible for dealing with changes and storing information
+ * @param timeUp Whether the timer has finished or the game has ended
+ * @param onCorrect The function called when correct input is given
+ * @param shouldFocus Whether focus should be called to the Composable
+ * @param onFocus The function called when focus is called via shouldFocus
+ */
 @Composable
 fun FlagText(
     state: FlagTextState,

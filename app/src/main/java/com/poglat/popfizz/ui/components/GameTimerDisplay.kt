@@ -6,6 +6,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.sp
 
+/**
+ * Shows a timer formatted to MM:SS
+ *
+ * @param state The GameTimer holding the clock
+ */
 @Composable
 fun GameTimer(
     state: GameTimerState,

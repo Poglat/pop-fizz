@@ -1,5 +1,11 @@
 package com.poglat.popfizz.utils
 
+/**
+ * Returns the name of a continent based on a Byte.
+ * 2 Least significant bits ignored
+ *
+ * @return Name of continent(s)
+ */
 fun UByte.getContinent(): String {
     return when (this.toInt().shr(2)) {
         1  -> "Africa"
