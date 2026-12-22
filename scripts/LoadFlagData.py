@@ -27,6 +27,8 @@ BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fi
 QUERYOUT = './out/2-RawQuery.json'
 FILTEROUT = './out/3-FilteredQuery.json'
 
+CHANGES = './Changes.json'
+
 QUERY = '''
 SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
 WHERE {
@@ -137,6 +139,13 @@ def filterQuery():
   if cleanData is None:
     return
 
+  changes = []
+  with open(CHANGES, 'r') as f:
+    changes = json.loads(f.read())
+  
+  print(changes['change'][0])
+  return
+
   filteredData = []
 
   for n in cleanData:
@@ -155,6 +164,7 @@ def filterQuery():
     f.write(json.dumps(filteredData, indent=2))
 
   print(f'Filtered from {len(cleanData)} to {len(filteredData)}')
+
 
 def cleanQuery():
   if not os.path.exists(QUERYOUT):
