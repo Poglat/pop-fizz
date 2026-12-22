@@ -28,6 +28,7 @@ QUERYOUT = './out/2-RawQuery.json'
 FILTEROUT = './out/3-FilteredQuery.json'
 
 CHANGES = './Changes.json'
+VALIDNAMES = './ValidNames.json'
 
 QUERY = '''
 SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
@@ -142,6 +143,10 @@ def filterQuery():
   changes = []
   with open(CHANGES, 'r') as f:
     changes = json.loads(f.read())
+  
+  validNames = []
+  with open(VALIDNAMES, 'r') as f:
+    validNames = json.loads(f.read())
 
   filteredData = []
 
@@ -162,6 +167,10 @@ def filterQuery():
       'unMembership': n['unMember'],
       'continent': n['continentLabel']
     }
+
+    if n['isoCode'] in validNames:
+      for name in validNames[n['isoCode']]:
+        newFlag['checkNames'].append(name)
 
     filteredData.append(newFlag)
 
