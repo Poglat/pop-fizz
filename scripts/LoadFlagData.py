@@ -20,9 +20,10 @@
 import os
 import urllib.parse, urllib.request
 
+VERSION = '2.0'
 BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fizz) py-urllib'}
 
-QUERYOUT = './out/1-RawQuery.txt'
+QUERYOUT = './out/2-RawQuery.txt'
 
 QUERY = '''
 SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
@@ -82,7 +83,6 @@ ORDER BY ?isoCode
 # [4] Download SVGs
 # [5] Add valid names 
 
-VERSION = '0.0'
 def main():
   if not os.path.isdir('./out'):
     os.makedirs('out')
@@ -96,6 +96,7 @@ def main():
         '[1] Exit',
         '',
         '[2] SPARQL Query', 
+        '[3] Filter Query',
         sep='\n'
     )
     action = input().strip()
@@ -110,6 +111,8 @@ def main():
         exit()
       case 2:
         writeSPARQL()
+      case 3:
+        filterQuery()
       case __:
         print('Invalid action')
 
@@ -125,6 +128,15 @@ def writeSPARQL():
 
   with open(QUERYOUT, 'w') as f:
     f.write(dataString)
+
+
+def filterQuery():
+  if not os.path.exists(QUERYOUT):
+    print('Query text not found! Create it by selecting [2]')
+  queryText = ''
+  with open(QUERYOUT, 'r') as f:
+    queryText = f.read()
+  print(queryText)
 
 
 if __name__ == '__main__':
