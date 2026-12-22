@@ -170,7 +170,8 @@ def filterQuery():
       'displayName': n['stateLabel'],
       'checkNames': [n['stateLabel'].lower()],
       'unMembership': n['unMember'],
-      'continent': n['continentLabel']
+      'continent': n['continentLabel'],
+      'flag': n['flag'] # removed before writing
     }
 
     if newFlag['continent'] == 'Insular Oceania': # TODO: Replace with handling continent String to Int
@@ -192,7 +193,7 @@ def filterQuery():
 
   for n in filteredData:
     if n['countryCode'] in duplicateTest:
-      if duplicateTest[n['countryCode']] == n: # ??
+      if duplicateTest[n['countryCode']] == n: # it works :)
         continue
       else:
         print('Duplicate code found!')
@@ -201,6 +202,17 @@ def filterQuery():
         exit()
     else:
       duplicateTest[n['countryCode']] = n
+
+    if n['flag'] in duplicateTest:
+      if duplicateTest[n['flag']] == n:
+        continue
+      else:
+        print('Duplicate flag found!')
+        print(f'\'{duplicateTest[n['flag']]}\', \'{n}\'')
+        print('Please fix filters and try again by selecting [2]')
+        exit()
+    else:
+      duplicateTest[n['flag']] = n
 
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
