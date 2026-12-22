@@ -142,9 +142,6 @@ def filterQuery():
   changes = []
   with open(CHANGES, 'r') as f:
     changes = json.loads(f.read())
-  
-  print(changes['change'][0])
-  return
 
   filteredData = []
 
@@ -158,7 +155,15 @@ def filterQuery():
     ):  
       continue
 
-    filteredData.append(n)
+    newFlag = {
+      'countryCode': n['isoCode'],
+      'displayName': n['stateLabel'],
+      'checkNames': [n['stateLabel'].lower()],
+      'unMembership': n['unMember'],
+      'continent': n['continentLabel']
+    }
+
+    filteredData.append(newFlag)
 
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
