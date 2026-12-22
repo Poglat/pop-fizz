@@ -173,6 +173,9 @@ def filterQuery():
       'continent': n['continentLabel']
     }
 
+    if newFlag['continent'] == 'Insular Oceania': # TODO: Replace with handling continent String to Int
+      newFlag['continent'] = 'Oceania'
+
     if itemId in changingCountry:
       jsonObject = changes['change'][changingCountry.index(itemId)]
       for key in jsonObject:
