@@ -17,6 +17,7 @@
 ################################################################################
 #           WARNING: MADE VERY POORLY!! URGENTLY NEEDS A REWRITE !!!           #
 ################################################################################
+import json
 import os
 import urllib.parse, urllib.request
 
@@ -131,14 +132,31 @@ def writeSPARQL():
 
 
 def filterQuery():
+  cleanData = cleanQuery()
+  if cleanData is None:
+    return
+
+  print(cleanData[0])
+
+
+def cleanQuery():
   if not os.path.exists(QUERYOUT):
     print('Query text not found! Create it by selecting [2]')
-    return 
-    
+    return
+
+  data = []
   queryText = ''
   with open(QUERYOUT, 'r') as f:
     queryText = f.read()
-  print(queryText)
+  queryData = json.loads(queryText)['results']['bindings']
+
+  for n in queryData:
+    country = {}
+    for key in n:
+      country[key] = n[key]['value']
+    data.append(country)
+  
+  return data
 
 
 if __name__ == '__main__':
