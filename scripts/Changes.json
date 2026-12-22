@@ -1,0 +1,22 @@
+{
+  "remove": [
+    "DK: Denmark vs Kingdom of Denmark duplicate; Kingdom is UN Member so gets precedence",
+    "Q35",
+    
+    "NL: Netherlands vs Kingdom of Netherlands duplicate; Kingdom is UN memmber so gets precedence",
+    "Q55",
+
+    "UK: UK vs St Helena, Ascension, Tobago duplicate; UK owns the territory so gets precedence",
+    "Q192184",
+
+    "US: US vs USMI duplicate; US owns the territory so gets precedence",
+    "Q16645"
+  ],
+  "change": [
+    {
+        "item": "Q159",
+        "continent": "Europe",
+        "reason": "Culturally treated as European not Asian, majority of population lives in Europe not Asia. However majority of landmass is in Asia, so it is disputable. May change continents to work on a byte system to allow multiple continents"
+    }
+  ]
+} 
