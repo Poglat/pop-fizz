@@ -24,8 +24,8 @@ import urllib.parse, urllib.request
 VERSION = '2.0'
 BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fizz) py-urllib'}
 
-QUERYOUT = './out/2-RawQuery.txt'
-FILTEROUT = './out/3-FilteredQuery.txt'
+QUERYOUT = './out/2-RawQuery.json'
+FILTEROUT = './out/3-FilteredQuery.json'
 
 QUERY = '''
 SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
