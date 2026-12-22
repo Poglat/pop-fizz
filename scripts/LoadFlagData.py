@@ -144,6 +144,10 @@ def filterQuery():
   with open(CHANGES, 'r') as f:
     changes = json.loads(f.read())
   
+  changingCountry = []
+  for n in changes['change']:
+    changingCountry.append(n['item'])
+  
   validNames = []
   with open(VALIDNAMES, 'r') as f:
     validNames = json.loads(f.read())
@@ -151,12 +155,13 @@ def filterQuery():
   filteredData = []
 
   for n in cleanData:
+    itemId = n['state'].split('/')[-1]
     if (  not 'isoCode' in n or # remove countries without isoCode 
                                 # TODO: add list of extra codes, checking against wikidata id
           n['extant'] == 'false' or  # remove historical countries
           n['codeInUse'] == 'false' or # remove countries with 'expired' codes
                                        # TODO: check for overlap; these countries may be fine to include
-          n['state'].split('/')[-1] in changes['remove'] # remove countries with a manual filter
+          itemId in changes['remove'] # remove countries with a manual filter
     ):  
       continue
 
@@ -167,6 +172,12 @@ def filterQuery():
       'unMembership': n['unMember'],
       'continent': n['continentLabel']
     }
+
+    if itemId in changingCountry:
+      jsonObject = changes['change'][changingCountry.index(itemId)]
+      for key in jsonObject:
+        if not key in ['item', 'reason']:
+          newFlag[key] = jsonObject[key]
 
     if n['isoCode'] in validNames:
       for name in validNames[n['isoCode']]:
