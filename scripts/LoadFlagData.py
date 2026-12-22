@@ -25,6 +25,7 @@ VERSION = '2.0'
 BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fizz) py-urllib'}
 
 QUERYOUT = './out/2-RawQuery.txt'
+FILTEROUT = './out/3-FilteredQuery.txt'
 
 QUERY = '''
 SELECT DISTINCT ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
@@ -136,8 +137,24 @@ def filterQuery():
   if cleanData is None:
     return
 
-  print(cleanData[0])
+  filteredData = []
 
+  for n in cleanData:
+    
+    if (  not 'isoCode' in n or # remove countries without isoCode 
+                                # TODO: add list of extra codes, checking against wikidata id
+          n['extant'] == 'false' or  # remove historical countries
+          n['codeInUse'] == 'false' # remove countries with 'expired' codes
+                                    # TODO: check for overlap; these countries may be fine to include
+    ):  
+      continue
+
+    filteredData.append(n)
+
+  with open(FILTEROUT, 'w') as f:
+    f.write(json.dumps(filteredData, indent=2))
+
+  print(f'Filtered from {len(cleanData)} to {len(filteredData)}')
 
 def cleanQuery():
   if not os.path.exists(QUERYOUT):
