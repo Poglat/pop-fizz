@@ -133,6 +133,8 @@ def writeSPARQL():
 def filterQuery():
   if not os.path.exists(QUERYOUT):
     print('Query text not found! Create it by selecting [2]')
+    return 
+    
   queryText = ''
   with open(QUERYOUT, 'r') as f:
     queryText = f.read()
