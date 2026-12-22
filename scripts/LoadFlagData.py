@@ -151,12 +151,12 @@ def filterQuery():
   filteredData = []
 
   for n in cleanData:
-    
     if (  not 'isoCode' in n or # remove countries without isoCode 
                                 # TODO: add list of extra codes, checking against wikidata id
           n['extant'] == 'false' or  # remove historical countries
-          n['codeInUse'] == 'false' # remove countries with 'expired' codes
-                                    # TODO: check for overlap; these countries may be fine to include
+          n['codeInUse'] == 'false' or # remove countries with 'expired' codes
+                                       # TODO: check for overlap; these countries may be fine to include
+          n['state'].split('/')[-1] in changes['remove'] # remove countries with a manual filter
     ):  
       continue
 
