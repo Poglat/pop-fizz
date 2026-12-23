@@ -207,8 +207,8 @@ def filterQuery():
     filteredData.append(newFlag)
 
   # Test for duplicates
-  duplicateTest('countryCode', filteredData)
-  duplicateTest('flag', filteredData)
+  filteredData = removeDuplicates('countryCode', filteredData)
+  filteredData = removeDuplicates('flag', filteredData)
 
   # Final cleaning of element
   for n in filteredData:
@@ -245,7 +245,7 @@ def cleanQuery():
   return data
 
 
-def duplicateTest(key, data):
+def removeDuplicates(key, data):
   duplicateTest = {}
   for n in data:
     if n[key] in duplicateTest:
@@ -258,6 +258,12 @@ def duplicateTest(key, data):
         exit()
     else:
       duplicateTest[n[key]] = n
+    
+  unique = []
+  for n in duplicateTest:
+    unique.append(duplicateTest[n])
+  
+  return unique
 
 
 def downloadSVGs():
