@@ -30,6 +30,18 @@ FILTEROUT = './out/3-FilteredQuery.json'
 CHANGES = './Changes.json'
 VALIDNAMES = './ValidNames.json'
 
+CONTINENTVALUE = {
+  'Africa': 0,
+  'Antarctica': 1,
+  'Asia': 2,
+  'Europe': 3,
+  'North America': 4,
+  'Oceania': 5,
+  'South America': 6,
+
+  'Insular Oceania': 5
+}
+
 QUERY = '''
 SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
 WHERE {
@@ -198,9 +210,14 @@ def filterQuery():
   duplicateTest('countryCode', filteredData)
   duplicateTest('flag', filteredData)
 
-  # Remove unnecessary element
+  # Final cleaning of element
   for n in filteredData:
     n.pop('flag')
+    try:
+      n['continent'] = CONTINENTVALUE[n['continent']]
+    except KeyError:
+      print('Unrecognized continent:',['continent'])
+      exit()
 
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
