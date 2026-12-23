@@ -86,7 +86,6 @@ ORDER BY ?isoCode
 # [2] SPARQL Query
 # [3] Filter Query
 # [4] Download SVGs
-# [5] Add valid names 
 
 def main():
   if not os.path.isdir('./out'):
@@ -102,6 +101,7 @@ def main():
         '',
         '[2] SPARQL Query', 
         '[3] Filter Query',
+        '[4] Download SVGs',
         sep='\n'
     )
     action = input().strip()
@@ -118,6 +118,8 @@ def main():
         writeSPARQL()
       case 3:
         filterQuery()
+      case 4:
+        downloadSVGs()
       case __:
         print('Invalid action')
 
@@ -136,6 +138,7 @@ def writeSPARQL():
 
 
 def filterQuery():
+  # Normalize JSON
   cleanData = cleanQuery()
   if cleanData is None:
     return
@@ -154,6 +157,7 @@ def filterQuery():
 
   filteredData = []
 
+  # Remove non valid flags
   for n in cleanData:
     itemId = n['state'].split('/')[-1]
     if (  not 'isoCode' in n or # remove countries without isoCode 
@@ -165,6 +169,7 @@ def filterQuery():
     ):  
       continue
 
+    # Copy only important values
     newFlag = {
       'countryCode': n['isoCode'],
       'displayName': n['stateLabel'],
@@ -189,9 +194,11 @@ def filterQuery():
 
     filteredData.append(newFlag)
 
+  # Test for duplicates
   duplicateTest('countryCode', filteredData)
   duplicateTest('flag', filteredData)
 
+  # Remove unnecessary element
   for n in filteredData:
     n.pop('flag')
 
@@ -234,6 +241,12 @@ def duplicateTest(key, data):
         exit()
     else:
       duplicateTest[n[key]] = n
+
+
+def downloadSVGs():
+  if not os.path.exists(FILTEROUT):
+    print('Filtered query not found! Create it by selecting [3]')
+    exit()
 
 
 if __name__ == '__main__':
