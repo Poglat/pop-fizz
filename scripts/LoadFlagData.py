@@ -173,9 +173,15 @@ def filterQuery():
   for n in cleanData:
     itemId = n['state'].split('/')[-1]
 
+    # Apply manual changes
+    if itemId in changingCountry:
+      jsonObject = changes['change'][changingCountry.index(itemId)]
+      for key in jsonObject:
+        if not key in ['item', 'reason']:
+          n[key] = jsonObject[key]
+
+    # Remove Invalid Flags
     if (  n['extant'] == 'false' or  # remove historical countries
-          n['codeInUse'] == 'false' or # remove countries with 'expired' codes
-                                       # TODO: check for overlap; these countries may be fine to include
           itemId in changes['remove'] # remove countries with a manual filter
     ):  
       continue
@@ -197,12 +203,6 @@ def filterQuery():
 
     if newFlag['continent'] == 'Insular Oceania': # TODO: Replace with handling continent String to Int
       newFlag['continent'] = 'Oceania'
-
-    if itemId in changingCountry:
-      jsonObject = changes['change'][changingCountry.index(itemId)]
-      for key in jsonObject:
-        if not key in ['item', 'reason']:
-          newFlag[key] = jsonObject[key]
 
     if n['isoCode'] in validNames:
       for name in validNames[n['isoCode']]:
