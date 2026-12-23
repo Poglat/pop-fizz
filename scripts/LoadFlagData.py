@@ -47,23 +47,28 @@ QUERY = '''
 SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
 WHERE {
   # Qualification
-  ?state p:P297 ?codeRow .
   ?state wdt:P41 ?flag.
   ?state wdt:P30 ?continent .
+  
+  # Remove Micronations
+  FILTER NOT EXISTS {?state wdt:P31 wd:Q188443}
  
   # Data Points
-  OPTIONAL { ?codeRow ps:P297 ?isoCode . }
+  OPTIONAL { 
+    ?state p:P297 ?codeRow .
+    ?codeRow ps:P297 ?isoCode . #isoCode
+    
+    BIND ( NOT EXISTS { # Code NOT in use
+      ?codeRow pq:P582 [] .
+    } as ?codeInUse )
+  }
   
   BIND ( EXISTS { # UN STATUS
     ?state  p:P463  ?member .          
     ?member ps:P463 wd:Q1065 . # United Nations
     
-    MINUS { ?member pq:P582 ?x . } # Membership that ended
+    MINUS { ?member pq:P582 [] . } # Membership that ended
   } as ?unMember )
-  
-  BIND ( NOT EXISTS { # Code NOT in use
-    ?codeRow pq:P582 [] .
-  } as ?codeInUse )
   
   BIND ( NOT EXISTS { # Dissolved, abolished or demolished
     ?state p:P576 [] . 
