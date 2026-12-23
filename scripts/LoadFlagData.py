@@ -172,14 +172,18 @@ def filterQuery():
   # Remove non valid flags
   for n in cleanData:
     itemId = n['state'].split('/')[-1]
-    if (  not 'isoCode' in n or # remove countries without isoCode 
-                                # TODO: add list of extra codes, checking against wikidata id
-          n['extant'] == 'false' or  # remove historical countries
+
+    if (  n['extant'] == 'false' or  # remove historical countries
           n['codeInUse'] == 'false' or # remove countries with 'expired' codes
                                        # TODO: check for overlap; these countries may be fine to include
           itemId in changes['remove'] # remove countries with a manual filter
     ):  
       continue
+
+    if not 'isoCode' in n:
+      print('Country code not found, add to', CHANGES)
+      print(n)
+      exit()
 
     # Copy only important values
     newFlag = {
