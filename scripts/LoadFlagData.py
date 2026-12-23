@@ -27,6 +27,8 @@ BOTHEADER = {'User-Agent': 'PopFizzDataBot/1.0 (https://github.com/Poglat/pop-fi
 QUERYOUT = './out/2-RawQuery.json'
 FILTEROUT = './out/3-FilteredQuery.json'
 
+INPUTLIMIT = 50 #https://commons.wikimedia.org/w/api.php
+
 CHANGES = './Changes.json'
 VALIDNAMES = './ValidNames.json'
 
@@ -269,6 +271,29 @@ def downloadSVGs():
   if not os.path.exists(FILTEROUT):
     print('Filtered query not found! Create it by selecting [3]')
     exit()
+
+  baseUrl = 'https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&titles='
+
+  flagData = []
+  with open (FILTEROUT, 'r') as f:
+    flagData = json.loads(f.read())
+
+  loopCount = 0
+  runningCount = 0
+  while True:
+    instanceUrl = baseUrl
+
+    for n in range(runningCount, min(runningCount + 50, len(flagData))):
+      instanceUrl += 'File:' + flagData[n]['flag'].split('/')[-1] + '|'
+      runningCount += 1
+      
+    if instanceUrl == baseUrl:
+      break
+
+    instanceUrl = instanceUrl[:-1] # remove final pipe
+
+    print(instanceUrl)
+    print()
 
 
 if __name__ == '__main__':
