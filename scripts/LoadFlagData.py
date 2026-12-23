@@ -189,30 +189,11 @@ def filterQuery():
 
     filteredData.append(newFlag)
 
-  duplicateTest = {}
+  duplicateTest('countryCode', filteredData)
+  duplicateTest('flag', filteredData)
 
   for n in filteredData:
-    if n['countryCode'] in duplicateTest:
-      if duplicateTest[n['countryCode']] == n: # it works :)
-        continue
-      else:
-        print('Duplicate code found!')
-        print(f'\'{duplicateTest[n['countryCode']]}\', \'{n}\'')
-        print('Please fix filters and try again by selecting [2]')
-        exit()
-    else:
-      duplicateTest[n['countryCode']] = n
-
-    if n['flag'] in duplicateTest:
-      if duplicateTest[n['flag']] == n:
-        continue
-      else:
-        print('Duplicate flag found!')
-        print(f'\'{duplicateTest[n['flag']]}\', \'{n}\'')
-        print('Please fix filters and try again by selecting [2]')
-        exit()
-    else:
-      duplicateTest[n['flag']] = n
+    n.pop('flag')
 
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
@@ -238,6 +219,21 @@ def cleanQuery():
     data.append(country)
   
   return data
+
+
+def duplicateTest(key, data):
+  duplicateTest = {}
+  for n in data:
+    if n[key] in duplicateTest:
+      if duplicateTest[n[key]] == n:
+        continue
+      else:
+        print(f'Duplicate {key} found!')
+        print(f'\'{duplicateTest[n[key]]}\'\n\'{n}\'')
+        print('Please fix filters and try again by selecting [2]')
+        exit()
+    else:
+      duplicateTest[n[key]] = n
 
 
 if __name__ == '__main__':
