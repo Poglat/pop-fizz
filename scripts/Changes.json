@@ -37,6 +37,9 @@
     "Heard Island and McDonald Islands vs Australia; Australia owns the territory so gets precedence",
     "Q131198",
 
+    "Johnston Atoll vs US; US owns the territory so gets precedence",
+    "Q131008",
+
     "Reunion vs France; France owns the territory so gets precedence",
     "Q17070",
 
@@ -44,7 +47,10 @@
     "Q126125",
 
     "Svalbard and Jan Mayen vs Norway; Norway owns the territory so gets precedence",
-    "Q842829"
+    "Q842829",
+
+    "Queen Maud Land Norway State Flag",
+    "Q189999"
   ],
   "change": [
     {
@@ -63,9 +69,19 @@
         "reason": "UN states Central Asia. Majority population and land within Asia"
     },
     {
+        "item": "Q5813",
+        "isoCode": "CNI",
+        "reason": "CaNary Islands, CaNarIas"
+    },
+    {
         "item": "Q129003",
         "continent": "Antarctica",
         "reason": "Keeps Antarcic territorial claims together. Vast majority of land in Adelie"
+    },
+    {
+        "item": "Q165783",
+        "isoCode": "ATB",
+        "reason": "Former code dropped in 1979"
     }
   ]
 } 
