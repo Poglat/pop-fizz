@@ -56,11 +56,12 @@ WHERE {
   FILTER EXISTS {
     ?state wdt:P31 ?type .
     VALUES ?type {
-      wd:Q3624078 # Sovereign State
-      wd:Q6256 # Country
-      wd:Q3024240 # Historical Country (Largely bloat, needed for Afghanistan)
-      wd:Q15239622 # Disputed Territories
-      wd:Q161243 # Dependant Territory
+      wd:Q3624078   # Sovereign State
+      wd:Q6256      # Country
+      wd:Q3024240   # Historical Country (Largely bloat, needed for Afghanistan)
+      wd:Q15239622  # Disputed Territories
+      wd:Q161243    # Dependant Territory
+      wd:Q26934845  # Integral Overseas Territory
     }
   }
  
