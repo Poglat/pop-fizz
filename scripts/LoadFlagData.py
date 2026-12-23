@@ -223,6 +223,8 @@ def filterQuery():
       print('Unrecognized continent:',['continent'])
       exit()
 
+  filteredData = sorted(filteredData, key=lambda x: x['countryCode'])
+
   with open(FILTEROUT, 'w') as f:
     f.write(json.dumps(filteredData, indent=2))
 
