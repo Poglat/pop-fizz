@@ -38,9 +38,8 @@ CONTINENTVALUE = {
   'North America': 4,
   'Oceania': 5,
   'South America': 6,
-
-  'Insular Oceania': 5
 }
+CONTINENTVALUE['Insular Oceania'] = CONTINENTVALUE['Oceania']
 
 QUERY = '''
 SELECT DISTINCT ?state ?isoCode ?stateLabel ?unMember ?continentLabel ?flag ?codeInUse ?extant
@@ -201,8 +200,11 @@ def filterQuery():
       'flag': n['flag'] # removed before writing
     }
 
-    if newFlag['continent'] == 'Insular Oceania': # TODO: Replace with handling continent String to Int
-      newFlag['continent'] = 'Oceania'
+    try:
+      newFlag['continent'] = CONTINENTVALUE[newFlag['continent']]
+    except KeyError:
+      print('Unrecognized continent:',newFlag['continent'])
+      exit()
 
     if n['isoCode'] in validNames:
       for name in validNames[n['isoCode']]:
@@ -217,11 +219,6 @@ def filterQuery():
   # Final cleaning of element
   for n in filteredData:
     n.pop('flag')
-    try:
-      n['continent'] = CONTINENTVALUE[n['continent']]
-    except KeyError:
-      print('Unrecognized continent:',['continent'])
-      exit()
 
   filteredData = sorted(filteredData, key=lambda x: x['countryCode'])
 
