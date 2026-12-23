@@ -31,6 +31,9 @@
     "French Guiana vs France; France owns the territory so gets precedence",
     "Q3769",
 
+    "Gaza Strip vs Palestine; Palestine (P219060) refers to the political entity of Palestine",
+    "Q39760",
+
     "Guadeloupe vs France; France owns the territroy so gets precedence",
     "Q17012",
 
@@ -40,9 +43,17 @@
     "Johnston Atoll vs US; US owns the territory so gets precedence",
     "Q131008",
 
+    "Peter I Island vs Norway; Norway owns the territory so gets precedence",
+    "Q202780",
+
+    "Repbulic of Crimea vs Autonomous Repbulic of Crimea; Autonomous is internationally recognized so takes precedence",
+    "Q15966495",
+
     "Reunion vs France; France owns the territory so gets precedence",
     "Q17070",
 
+
+    
     "Saint Martin vs France; France owns the territory so gets precedence",
     "Q126125",
 
@@ -50,7 +61,26 @@
     "Q842829",
 
     "Queen Maud Land Norway State Flag",
-    "Q189999"
+    "Q189999",
+
+    "Brazilian Antarcica vs Brazil; Brazil owns the territory so gets precedence",
+    "Q1071158",
+
+    "Iranian Antarcica vs Iran; Iran owns the territory so gets precedence",
+    "Q105500239",
+
+
+    "OTHER",
+
+
+    "No longer exists https://en.wikipedia.org/wiki/American_occupation_zone_in_Germany",
+    "Q55304",
+
+    "No english information; flag appears to be erroneously empty",
+    "Q124618640",
+
+    "No longer exists https://en.wikipedia.org/wiki/Kingdom_of_Ambawang#Collapse_and_reintegration",
+    "Q134268374"
   ],
   "change": [
     {
@@ -84,6 +114,11 @@
         "reason": "CaNary Islands, CaNarIas"
     },
     {
+        "item": "Q10372207",
+        "isoCode": "ATA",
+        "reason": "Antarctic Treaty Area, may be removed in future"
+    },
+    {
         "item": "Q129003",
         "continentLabel": "Antarctica",
         "isoCode": "TF",
@@ -93,6 +128,52 @@
         "item": "Q165783",
         "isoCode": "ATB",
         "reason": "Former code dropped in 1979"
+    },
+    {
+        "item": "Q756294",
+        "isoCode": "CRM",
+        "reason": "autonomous republic of CRiMea"
+    },
+    {
+        "item": "Q16150196",
+        "isoCode": "DPR",
+        "reason": "Donetsk Peoples Republic"
+    },
+    {
+        "item": "Q16746854",
+        "isoCode": "LPR",
+        "reason": "Luhansk Peoples Republic"
+    },
+    {
+        "item": "Q23427",
+        "isoCode": "OSS",
+        "continentLabel": "Asia",
+        "reason": "south OSSetia; primarily in asia"
+    },
+    {
+        "item": "Q23681",
+        "isoCode": "NCP",
+        "reason": "Northern CyPrus"
+    },
+    {
+        "item": "Q2478280",
+        "isoCode": "ORM",
+        "reason": "ORMus"
+    },
+    {
+        "item": "Q327",
+        "isoCode": "BRT",
+        "reason": "BRiTtany"
+    },
+    {
+        "item": "Q34754",
+        "isoCode": "SML",
+        "reason": "SoMaliLand"
+    },
+    {
+        "item": "Q5831",
+        "isoCode": "MLA",
+        "reason": "MeliLlA"
     }
   ]
 } 
