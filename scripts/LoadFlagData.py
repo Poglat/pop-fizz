@@ -54,7 +54,8 @@ WHERE {
   # FAR easier to do a positive search rather than a negative (>6k items)
   # /Some/ relevant items /may/ be missing
   FILTER EXISTS {
-    ?state wdt:P31 ?type .
+    ?state p:P31 ?statement .
+    ?statement ps:P31 ?type .
     VALUES ?type {
       wd:Q3624078   # Sovereign State
       wd:Q6256      # Country
