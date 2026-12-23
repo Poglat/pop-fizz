@@ -50,8 +50,19 @@ WHERE {
   ?state wdt:P41 ?flag.
   ?state wdt:P30 ?continent .
   
-  # Remove Micronations
-  FILTER NOT EXISTS {?state wdt:P31 wd:Q188443}
+  # Valid Instances To Be Tested 
+  # FAR easier to do a positive search rather than a negative (>6k items)
+  # /Some/ relevant items /may/ be missing
+  FILTER EXISTS {
+    ?state wdt:P31 ?type .
+    VALUES ?type {
+      wd:Q3624078 # Sovereign State
+      wd:Q6256 # Country
+      wd:Q3024240 # Historical Country (Largely bloat, needed for Afghanistan)
+      wd:Q15239622 # Disputed Territories
+      wd:Q161243 # Dependant Territory
+    }
+  }
  
   # Data Points
   OPTIONAL { 
@@ -71,7 +82,11 @@ WHERE {
   } as ?unMember )
   
   BIND ( NOT EXISTS { # Dissolved, abolished or demolished
-    ?state p:P576 [] . 
+    ?state ?value [] . 
+    VALUES ?value {
+      p:P576 # Dissolved Abolished or Demolished
+      p:P582 # End Time
+    }
   } as ?extant )
   
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
