@@ -51,14 +51,14 @@
 
     "Reunion vs France; France owns the territory so gets precedence",
     "Q17070",
-
-
-    
+ 
     "Saint Martin vs France; France owns the territory so gets precedence",
     "Q126125",
 
     "Svalbard and Jan Mayen vs Norway; Norway owns the territory so gets precedence",
     "Q842829",
+    "Q25231",
+    "Q14056",
 
     "Queen Maud Land Norway State Flag",
     "Q189999",
@@ -174,6 +174,36 @@
         "item": "Q5831",
         "isoCode": "MLA",
         "reason": "MeliLlA"
+    },
+    {
+        "item": "Q25263",
+        "isoCode": "AZR",
+        "reason": "AZoRes"
+    },
+    {
+        "item": "Q25396",
+        "isoCode": "BNA",
+        "reason": "BoNAire"
+    },
+    {
+        "item": "Q25528",
+        "isoCode": "SBA",
+        "reason": "SaBA"
+    },
+    {
+        "item": "Q26180",
+        "isoCode": "SEU",
+        "reason": "Sint EUstatius"
+    },
+    {
+        "item": "Q26253",
+        "isoCode": "MDR",
+        "reason": "MaDeiRa"
+    },
+    {
+        "item": "Q3626",
+        "isoCode": "CAT",
+        "reason": "Chilean Antarctic Territory"
     }
   ]
 } 
