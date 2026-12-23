@@ -1,16 +1,50 @@
 {
   "remove": [
-    "DK: Denmark vs Kingdom of Denmark duplicate; Kingdom is UN Member so gets precedence",
+    "CODE DUPLICATES",
+
+
+    "DK: Denmark vs Kingdom of Denmark; Kingdom is UN Member so gets precedence",
     "Q35",
-    
-    "NL: Netherlands vs Kingdom of Netherlands duplicate; Kingdom is UN memmber so gets precedence",
+
+    "NL: Netherlands vs Kingdom of Netherlands; Kingdom is UN memmber so gets precedence",
     "Q55",
 
-    "UK: UK vs St Helena, Ascension, Tobago duplicate; UK owns the territory so gets precedence",
+    "UK: UK vs St Helena, Ascension, Tobago; UK owns the territory so gets precedence",
     "Q192184",
 
-    "US: US vs USMI duplicate; US owns the territory so gets precedence",
-    "Q16645"
+    "US: US vs USMI; US owns the territory so gets precedence",
+    "Q16645",
+
+
+    "FLAG DUPLICATES",
+
+
+    "Bouvet Island vs Norway; Norway owns the territory so gets precedence",
+    "Q23408",
+
+    "Cocos (Keeling) Islands vs Australia; Australia owns the territory so gets precedence",
+    "Q36004",
+
+    "Clipperton Island vs France; France owns the territory so gets precedence",
+    "Q161258",
+
+    "French Guiana vs France; France owns the territory so gets precedence",
+    "Q3769",
+
+    "Guadeloupe vs France; France owns the territroy so gets precedence",
+    "Q17012",
+
+    "Heard Island and McDonald Islands vs Australia; Australia owns the territory so gets precedence",
+    "Q131198",
+
+    "Reunion vs France; France owns the territory so gets precedence",
+    "Q17070",
+
+    "Saint Martin vs France; France owns the territory so gets precedence",
+    "Q126125",
+
+    "Svalbard and Jan Mayen vs Norway; Norway owns the territory so gets precedence",
+    "Q842829"
   ],
   "change": [
     {
