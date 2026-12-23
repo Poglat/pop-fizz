@@ -69,6 +69,16 @@
         "reason": "UN states Central Asia. Majority population and land within Asia"
     },
     {
+        "item": "Q574",
+        "isoCode": "TL",
+        "reason": "TP ended 2002"
+    },
+    {
+        "item": "Q836",
+        "isoCode": "MM",
+        "reason": "BU code ended 1989"
+    },
+    {
         "item": "Q5813",
         "isoCode": "CNI",
         "reason": "CaNary Islands, CaNarIas"
@@ -76,7 +86,8 @@
     {
         "item": "Q129003",
         "continentLabel": "Antarctica",
-        "reason": "Keeps Antarcic territorial claims together. Vast majority of land in Adelie"
+        "isoCode": "TF",
+        "reason": "Keeps Antarcic territorial claims together. Vast majority of land in Adelie; FQ ended 1979"
     },
     {
         "item": "Q165783",
