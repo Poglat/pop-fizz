@@ -216,10 +216,6 @@ def filterQuery():
   filteredData = removeDuplicates('countryCode', filteredData)
   filteredData = removeDuplicates('flag', filteredData)
 
-  # Final cleaning of element
-  for n in filteredData:
-    n.pop('flag')
-
   filteredData = sorted(filteredData, key=lambda x: x['countryCode'])
 
   with open(FILTEROUT, 'w') as f:
